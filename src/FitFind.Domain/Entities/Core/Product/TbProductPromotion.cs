@@ -7,7 +7,7 @@ public class TbProductPromotion : SharedKernelBaseTable
     public Guid ProductId { get; set; }
 
     public PromotionType PromotionType { get; set; }
-    public string PromoCode { get; set; }
+    public string PromoCode { get; set; } = null!;
 
     public decimal? PromotionValue { get; set; }
 
