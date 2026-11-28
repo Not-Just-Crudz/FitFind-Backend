@@ -58,8 +58,7 @@ public partial class FitFindDbContext : SharedKernelDbContext<TbUser, TbRole>
 
         foreach (IMutableEntityType entityType in builder.Model.GetEntityTypes())
         {
-            if (typeof(SharedKernelBaseTable).IsAssignableFrom(entityType.ClrType)
-                && entityType.GetTableName() is null)
+            if (typeof(SharedKernelBaseTable).IsAssignableFrom(entityType.ClrType))
             {
                 EntityTypeBuilder? entity = builder.Entity(entityType.ClrType);
 
