@@ -1,4 +1,4 @@
-namespace FitFind.Domain.Entities.Billing;
+namespace FitFind.Domain.Entities.Subscription.Plans;
 
 public class TbFeatureValue : SharedKernelBaseTable
 {

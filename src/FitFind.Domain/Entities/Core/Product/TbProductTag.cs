@@ -1,6 +1,6 @@
 using FitFind.Domain.Entities.Ads;
 
-namespace FitFind.Domain.Entities.Core;
+namespace FitFind.Domain.Entities.Core.Product;
 
 public class TbProductTag : SharedKernelBaseTable
 {

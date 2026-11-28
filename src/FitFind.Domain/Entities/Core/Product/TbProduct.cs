@@ -1,6 +1,6 @@
 using FitFind.Domain.Enums;
 
-namespace FitFind.Domain.Entities.Core;
+namespace FitFind.Domain.Entities.Core.Product;
 
 public class TbProduct : SharedKernelBaseTable
 {

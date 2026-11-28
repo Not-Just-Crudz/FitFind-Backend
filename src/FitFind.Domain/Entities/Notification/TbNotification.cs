@@ -1,6 +1,6 @@
 using FitFind.Domain.Enums;
 
-namespace FitFind.Domain.Entities.Platform;
+namespace FitFind.Domain.Entities.Notification;
 
 public class TbNotification : SharedKernelBaseTable
 {

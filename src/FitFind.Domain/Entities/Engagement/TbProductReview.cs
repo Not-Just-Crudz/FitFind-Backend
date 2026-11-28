@@ -1,6 +1,6 @@
 using FitFind.Domain.Enums;
-using FitFind.Domain.Entities.Core;
 using FitFind.Domain.Entities.Purchase;
+using FitFind.Domain.Entities.Core.Product;
 
 namespace FitFind.Domain.Entities.Engagement;
 

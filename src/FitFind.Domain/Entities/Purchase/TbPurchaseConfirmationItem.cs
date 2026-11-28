@@ -1,4 +1,4 @@
-using FitFind.Domain.Entities.Core;
+using FitFind.Domain.Entities.Core.Product;
 using FitFind.Domain.Entities.Delivery;
 using FitFind.Domain.Entities.Reservation;
 

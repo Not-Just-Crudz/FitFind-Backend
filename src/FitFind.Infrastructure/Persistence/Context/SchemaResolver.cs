@@ -1,13 +1,15 @@
 using FitFind.Domain.Entities.Ads;
 using FitFind.Domain.Entities.Billing;
 using FitFind.Domain.Entities.Core;
+using FitFind.Domain.Entities.Core.Product;
 using FitFind.Domain.Entities.Delivery;
 using FitFind.Domain.Entities.Engagement;
 using FitFind.Domain.Entities.Merchant;
-using FitFind.Domain.Entities.Platform;
+using FitFind.Domain.Entities.Notification;
 using FitFind.Domain.Entities.Purchase;
 using FitFind.Domain.Entities.Reservation;
 using FitFind.Domain.Entities.Subscription;
+using FitFind.Domain.Entities.Subscription.Plans;
 using FitFind.Domain.Entities.Support;
 using FitFind.Infrastructure.Identity;
 using SharedKernel.Domains.Models.Logging;

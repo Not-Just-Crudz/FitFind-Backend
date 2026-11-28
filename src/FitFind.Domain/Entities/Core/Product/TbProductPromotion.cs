@@ -1,7 +1,6 @@
-﻿using FitFind.Domain.Entities.Core;
-using FitFind.Domain.Enums;
+﻿using FitFind.Domain.Enums;
 
-namespace FitFind.Domain.Entities.Merchant;
+namespace FitFind.Domain.Entities.Core.Product;
 
 public class TbProductPromotion : SharedKernelBaseTable
 {

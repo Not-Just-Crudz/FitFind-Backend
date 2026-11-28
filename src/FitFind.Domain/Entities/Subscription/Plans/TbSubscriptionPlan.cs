@@ -1,7 +1,7 @@
 using FitFind.Domain.Enums;
 using FitFind.Domain.Entities.Core;
 
-namespace FitFind.Domain.Entities.Billing;
+namespace FitFind.Domain.Entities.Subscription.Plans;
 
 public class TbSubscriptionPlan : SharedKernelBaseTable
 {

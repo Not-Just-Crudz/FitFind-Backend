@@ -1,6 +1,6 @@
 using FitFind.Domain.Enums;
 
-namespace FitFind.Domain.Entities.Platform;
+namespace FitFind.Domain.Entities.Notification;
 
 /// <summary>
 /// Feature Priority: P1

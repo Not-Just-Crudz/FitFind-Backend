@@ -1,6 +1,7 @@
 using FitFind.Domain.Enums;
 using FitFind.Domain.Entities.Merchant;
 using FitFind.Domain.Entities.Billing;
+using FitFind.Domain.Entities.Subscription.Plans;
 
 namespace FitFind.Domain.Entities.Subscription;
 
