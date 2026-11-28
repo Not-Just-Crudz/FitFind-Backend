@@ -1,3 +1,4 @@
+using FitFind.Domain.Entities.Ads;
 using FitFind.Domain.Entities.Billing;
 using FitFind.Domain.Entities.Core;
 using FitFind.Domain.Entities.Delivery;
@@ -31,6 +32,8 @@ public static class SchemaResolver
     public const string Platform = "Platform";
     public const string Delivery = "Delivery";
     public const string Reservation = "Reservation";
+    public const string Purchase = "Purchase";
+    public const string Ads = "Ads";
     public const string Support = "Support";
 
     #endregion
@@ -52,6 +55,12 @@ public static class SchemaResolver
         { nameof(TbProductVariant),          Core },
         { nameof(TbProductImage),            Core },
 
+        // Ads
+        { nameof(TbAdCampaign),              Ads },
+        { nameof(TbAdCreative),              Ads },
+        { nameof(TbAdTargeting),             Ads },
+        { nameof(TbAdMetric),                Ads },
+
         // Delivery
         { nameof(TbDeliveryOrder),           Delivery },
         { nameof(TbDeliveryOrderItem),       Delivery },
@@ -59,8 +68,10 @@ public static class SchemaResolver
         // Reservation
         { nameof(TbReservation),             Reservation },
         { nameof(TbReservationItem),         Reservation },
-        { nameof(TbPurchaseConfirmation),    Reservation },
-        { nameof(TbPurchaseConfirmationItem),Reservation },
+
+        // Purchase
+        { nameof(TbPurchaseConfirmation),    Purchase },
+        { nameof(TbPurchaseConfirmationItem),Purchase },
 
         // Merchant
         { nameof(TbBusiness),                Merchant },
