@@ -1,7 +1,8 @@
 using FitFind.Domain.Entities.Core;
 using FitFind.Domain.Entities.Delivery;
+using FitFind.Domain.Entities.Reservation;
 
-namespace FitFind.Domain.Entities.Reservation;
+namespace FitFind.Domain.Entities.Purchase;
 
 public class TbPurchaseConfirmationItem : SharedKernelBaseTable
 {

@@ -11,6 +11,7 @@ using FitFind.Infrastructure.Identity;
 using FitFind.Domain.Entities.Delivery;
 using FitFind.Domain.Entities.Subscription;
 using FitFind.Domain.Entities.Engagement.Question;
+using FitFind.Domain.Entities.Purchase;
 
 namespace FitFind.Infrastructure.Persistence.Context;
 
