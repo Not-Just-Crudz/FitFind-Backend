@@ -1,17 +1,16 @@
 using FitFind.Domain.Entities.Billing;
 using FitFind.Domain.Entities.Core;
+using FitFind.Domain.Entities.Delivery;
 using FitFind.Domain.Entities.Engagement;
-using FitFind.Domain.Entities.Inventory;
 using FitFind.Domain.Entities.Merchant;
 using FitFind.Domain.Entities.Platform;
+using FitFind.Domain.Entities.Purchase;
+using FitFind.Domain.Entities.Reservation;
+using FitFind.Domain.Entities.Subscription;
+using FitFind.Domain.Entities.Support;
+using FitFind.Infrastructure.Identity;
 using SharedKernel.Domains.Models.Logging;
 using SharedKernel.Domains.Models.RefreshToken;
-using FitFind.Domain.Entities.Reservation;
-using FitFind.Infrastructure.Identity;
-using FitFind.Domain.Entities.Delivery;
-using FitFind.Domain.Entities.Subscription;
-using FitFind.Domain.Entities.Engagement.Question;
-using FitFind.Domain.Entities.Purchase;
 
 namespace FitFind.Infrastructure.Persistence.Context;
 
@@ -32,6 +31,7 @@ public static class SchemaResolver
     public const string Platform = "Platform";
     public const string Delivery = "Delivery";
     public const string Reservation = "Reservation";
+    public const string Support = "Support";
 
     #endregion
 
@@ -44,7 +44,8 @@ public static class SchemaResolver
         { nameof(TbUserSession),             Identity },
         { nameof(TbAuditLog),                Audit },
 
-        // Core: generic ecommerce content
+        // Core
+        { nameof(TbCurrency),                Core },
         { nameof(TbAddress),                 Core },
         { nameof(TbCategory),                Core },
         { nameof(TbProduct),                 Core },
@@ -68,24 +69,14 @@ public static class SchemaResolver
         { nameof(TbBusinessEmployee),        Merchant },
         { nameof(TbCollection),              Merchant },
         { nameof(TbCollectionProduct),       Merchant },
-
-        // Inventory
-        { nameof(TbBranchInventory),         Inventory },
-        { nameof(TbBranchPrice),             Inventory },
+        { nameof(TbProductPromotion),        Merchant },
 
         // Engagement
         { nameof(TbProductReview),           Engagement },
-        { nameof(TbCustomerPreference),      Engagement },
-        { nameof(TbCustomerPreferenceStyle), Engagement },
-        { nameof(TbCustomerPreferenceColor), Engagement },
         { nameof(TbWishlistItem),            Engagement },
         { nameof(TbShopFollow),              Engagement },
         { nameof(TbProductWatch),            Engagement },
         { nameof(TbRecentlyViewedProduct),   Engagement },
-        { nameof(TbCustomerQuestion),        Engagement },
-        { nameof(TbQuestionMessage),         Engagement },
-        { nameof(TbSupportCase),             Engagement },
-        { nameof(TbSupportCaseMessage),      Engagement },
 
         // Billing
         { nameof(TbSubscriptionPlan),        Billing },
@@ -99,7 +90,14 @@ public static class SchemaResolver
         { nameof(TbNotification),            Platform },
         { nameof(TbNotificationPreference),  Platform },
         { nameof(TbNotificationDelivery),    Platform },
-        { nameof(TbBusinessInsight),         Platform },
+
+        // Support
+        { nameof(TbSupportCategory),         Support },
+        { nameof(TbSupportTicket),           Support },
+        { nameof(TbSupportTicketAssignment), Support },
+        { nameof(TbSupportTicketAttachment), Support },
+        { nameof(TbSupportTicketMessage),    Support },
+        { nameof(TbSupportTicketStatusHistory), Support },
     };
 
     /// <summary>
