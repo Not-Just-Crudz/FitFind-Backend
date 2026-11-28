@@ -12,4 +12,5 @@ public class TbProduct : SharedKernelBaseTable
     public ProductStatus ProductStatus { get; set; } = ProductStatus.Draft;
 
     public TbCategory? Category { get; set; }
+    public ICollection<TbProductTagProduct> ProductTags { get; set; } = new List<TbProductTagProduct>();
 }
