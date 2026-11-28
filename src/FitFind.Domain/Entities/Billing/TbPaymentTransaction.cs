@@ -17,5 +17,5 @@ public class TbPaymentTransaction : SharedKernelBaseTable
     public string? FailureReason { get; set; }
     public DateTime? CompletedAtUtc { get; set; }
     public TbBusiness? Business { get; set; }
-    public TbCurrency Currency { get; set; }
+    public TbCurrency Currency { get; set; } = null!;
 }
