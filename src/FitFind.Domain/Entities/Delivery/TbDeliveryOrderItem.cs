@@ -11,8 +11,6 @@ public class TbDeliveryOrderItem : SharedKernelBaseTable
     public string? SKUSnapshot { get; set; }
     public int Quantity { get; set; }
     public decimal UnitPriceSnapshot { get; set; }
-    public string CurrencyCode { get; set; } = null!;
-
     public TbDeliveryOrder? DeliveryOrder { get; set; }
     public TbProductVariant? ProductVariant { get; set; }
 }
