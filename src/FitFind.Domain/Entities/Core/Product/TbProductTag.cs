@@ -1,0 +1,11 @@
+using FitFind.Domain.Entities.Ads;
+
+namespace FitFind.Domain.Entities.Core;
+
+public class TbProductTag : SharedKernelBaseTable
+{
+    public string Name { get; set; } = null!;
+
+    public ICollection<TbProductTagProduct> Products { get; set; } = new List<TbProductTagProduct>();
+    public ICollection<TbAdTargetingTag> AdTargetings { get; set; } = new List<TbAdTargetingTag>();
+}
