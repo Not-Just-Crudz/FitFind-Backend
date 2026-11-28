@@ -62,6 +62,7 @@ public partial class FitFindDbContext : SharedKernelDbContext<TbUser, TbRole>
             {
                 EntityTypeBuilder? entity = builder.Entity(entityType.ClrType);
 
+                // Table names and schemas are centralized here and in SchemaResolver.
                 entity.ToTable(
                     FormatHelper.RemovePrefix($"{FormatHelper.Pluralize(entityType.ClrType.Name)}", "Tb"),
                     SchemaResolver.Resolve(entityType.ClrType));
