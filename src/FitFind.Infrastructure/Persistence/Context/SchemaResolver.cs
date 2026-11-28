@@ -9,7 +9,15 @@ public static class SchemaResolver
 
     public const string Identity = "Identity";
     public const string Audit = "Audit";
-    public const string Core = "Core";
+    public const string Core = "core";
+    public const string Auth = "auth";
+    public const string Merchant = "merchant";
+    public const string Catalog = "catalog";
+    public const string Inventory = "inventory";
+    public const string Commerce = "commerce";
+    public const string Engagement = "engagement";
+    public const string Billing = "billing";
+    public const string Platform = "platform";
 
     #endregion
 
