@@ -1,0 +1,25 @@
+using FitFind.Domain.Entities.Core;
+using FitFind.Domain.Enums;
+
+namespace FitFind.Domain.Entities.Billing;
+
+public class TbRefund : SharedKernelBaseTable
+{
+    public Guid PaymentTransactionId { get; set; }
+    public decimal Amount { get; set; }
+    public Guid CurrencyId { get; set; }
+
+    public RefundStatus Status { get; set; } = RefundStatus.Pending;
+    public PaymentProviderType Provider { get; set; } = PaymentProviderType.Unknown;
+    public string? ProviderReference { get; set; }
+
+    public string? Reason { get; set; }
+    public string? FailureReason { get; set; }
+    public DateTime RequestedAtUtc { get; set; }
+    public DateTime? CompletedAtUtc { get; set; }
+
+    public TbPaymentTransaction? PaymentTransaction { get; set; }
+    public TbCurrency Currency { get; set; } = null!;
+
+    public ICollection<TbRefundItem> Items { get; set; } = new List<TbRefundItem>();
+}
