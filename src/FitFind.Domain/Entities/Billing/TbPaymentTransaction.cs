@@ -12,7 +12,7 @@ public class TbPaymentTransaction : SharedKernelBaseTable
     public PaymentTransactionStatus Status { get; set; } = PaymentTransactionStatus.Initiated;
     public decimal Amount { get; set; }
     public Guid CurrencyId { get; set; }
-    public string? ProviderName { get; set; }
+    public PaymentProviderType Provider { get; set; } = PaymentProviderType.Unknown;
     public string? ProviderReference { get; set; }
     public string? FailureReason { get; set; }
     public DateTime? CompletedAtUtc { get; set; }
