@@ -1,9 +1,8 @@
-﻿using FitFind.Infrastructure.Persistence.Context;
-using Microsoft.EntityFrameworkCore;
+﻿using Microsoft.EntityFrameworkCore;
 using Microsoft.EntityFrameworkCore.Design;
 using Microsoft.Extensions.Configuration;
 
-namespace LockIn.Infra.Context;
+namespace FitFind.Infrastructure.Persistence.Context;
 
 public class FitFindDbContextFactory : IDesignTimeDbContextFactory<FitFindDbContext>
 {
