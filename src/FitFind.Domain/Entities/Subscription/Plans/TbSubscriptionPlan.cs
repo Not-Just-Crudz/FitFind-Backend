@@ -1,4 +1,5 @@
 using FitFind.Domain.Enums;
+using FitFind.Domain.Entities.Core;
 
 namespace FitFind.Domain.Entities.Billing;
 
@@ -8,10 +9,11 @@ public class TbSubscriptionPlan : SharedKernelBaseTable
     public string? Description { get; set; }
 
     public decimal Price { get; set; }
-    public string CurrencyCode { get; set; } = null!;
+    public Guid CurrencyId { get; set; }
 
     public int BillingPeriodValue { get; set; }
     public BillingPeriodUnitType BillingPeriodUnit { get; set; }
 
     public ICollection<TbPlanFeature> PlanFeatures { get; set; } = new List<TbPlanFeature>();
+    public TbCurrency Currency { get; set; }
 }
