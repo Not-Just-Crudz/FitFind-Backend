@@ -1,6 +1,6 @@
 using SharedKernel.Infra.Identity;
 
-namespace FitFind.Domain.Entities.Auth;
+namespace FitFind.Infrastructure.Identity;
 
 public class TbRole : SharedKernelAppRole
 {
