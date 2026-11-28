@@ -54,11 +54,14 @@ public static class SchemaResolver
         { nameof(TbProduct),                 Core },
         { nameof(TbProductVariant),          Core },
         { nameof(TbProductImage),            Core },
+        { nameof(TbProductTag),              Core },
+        { nameof(TbProductTagProduct),       Core },
 
         // Ads
         { nameof(TbAdCampaign),              Ads },
         { nameof(TbAdCreative),              Ads },
         { nameof(TbAdTargeting),             Ads },
+        { nameof(TbAdTargetingTag),          Ads },
         { nameof(TbAdMetric),                Ads },
 
         // Delivery
@@ -92,6 +95,7 @@ public static class SchemaResolver
         // Billing
         { nameof(TbSubscriptionPlan),        Billing },
         { nameof(TbFeature),                 Billing },
+        { nameof(TbFeatureValue),            Billing },
         { nameof(TbPlanFeature),             Billing },
         { nameof(TbBusinessSubscription),    Billing },
         { nameof(TbPaymentTransaction),      Billing },
