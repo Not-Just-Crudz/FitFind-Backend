@@ -1,0 +1,17 @@
+using FitFind.Domain.Enums;
+using FitFind.Domain.Entities.Merchant;
+using FitFind.Domain.Entities.Billing;
+
+namespace FitFind.Domain.Entities.Subscription;
+
+public class TbBusinessSubscription : SharedKernelBaseTable
+{
+    public Guid BusinessId { get; set; }
+    public Guid PlanId { get; set; }
+    public BusinessSubscriptionStatus Status { get; set; } = BusinessSubscriptionStatus.PendingPayment;
+    public DateTime? StartedAt { get; set; }
+    public DateTime? ExpiresAt { get; set; }
+
+    public TbBusiness? Business { get; set; }
+    public TbSubscriptionPlan? Plan { get; set; }
+}
