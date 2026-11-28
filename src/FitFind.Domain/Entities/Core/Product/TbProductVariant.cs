@@ -1,0 +1,11 @@
+namespace FitFind.Domain.Entities.Core;
+
+public class TbProductVariant : SharedKernelBaseTable
+{
+    public Guid ProductId { get; set; }
+    public string? SKU { get; set; }
+    public string? Size { get; set; }
+    public string? Color { get; set; }
+
+    public TbProduct? Product { get; set; }
+}
