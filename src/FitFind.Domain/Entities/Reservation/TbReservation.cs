@@ -23,5 +23,5 @@ public class TbReservation : SharedKernelBaseTable
 
     public TbPaymentTransaction PaymentTransaction { get; set; } = new TbPaymentTransaction();
     public TbBranch? Branch { get; set; }
-    public TbCurrency Currency { get; set; }
+    public TbCurrency Currency { get; set; } = null!;
 }
