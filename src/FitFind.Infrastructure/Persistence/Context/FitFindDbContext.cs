@@ -1,5 +1,4 @@
-using FitFind.Domain.Entities.Auth;
-using LockIn.Infra.Context;
+using FitFind.Infrastructure.Identity;
 using Microsoft.AspNetCore.Identity;
 using Microsoft.EntityFrameworkCore;
 using Microsoft.EntityFrameworkCore.Metadata;
