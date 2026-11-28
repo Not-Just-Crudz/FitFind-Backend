@@ -28,25 +28,38 @@ public partial class FitFindDbContext : SharedKernelDbContext<TbUser, TbRole>
         #region Identity Tables Schema
 
         builder.Entity<TbUser>()
-            .ToTable("users");
+            .ToTable("Users",
+            SchemaResolver.Identity);
 
         builder.Entity<TbRole>()
-            .ToTable("roles");
+            .ToTable("Roles",
+            SchemaResolver.Identity);
 
         builder.Entity<IdentityUserRole<Guid>>()
-            .ToTable("user_roles");
+            .ToTable("UserRoles",
+            SchemaResolver.Identity);
 
         builder.Entity<IdentityUserClaim<Guid>>()
-            .ToTable("user_claims");
+            .ToTable("UserClaims",
+            SchemaResolver.Identity);
 
         builder.Entity<IdentityUserLogin<Guid>>()
-            .ToTable("user_logins");
+            .ToTable("UserLogins",
+            SchemaResolver.Identity);
 
         builder.Entity<IdentityUserToken<Guid>>()
-            .ToTable("user_tokens");
+            .ToTable("UserTokens",
+            SchemaResolver.Identity);
 
         builder.Entity<IdentityRoleClaim<Guid>>()
-            .ToTable("role_claims");
+            .ToTable("RoleClaims",
+            SchemaResolver.Identity);
+
+        builder.Entity<IdentityPasskeyData>(b =>
+        {
+            b.HasNoKey();
+            b.ToTable("PasskeyData", SchemaResolver.Identity);
+        });
 
         #endregion
 
