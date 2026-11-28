@@ -9,6 +9,7 @@ public class TbPaymentTransaction : SharedKernelBaseTable
     public Guid? PayerUserId { get; set; }
     public Guid? BusinessId { get; set; }
     public string PaymentType { get; set; } = null!;
+    public PaymentDirectionType Direction { get; set; } = PaymentDirectionType.ToSite;
     public PaymentTransactionStatus Status { get; set; } = PaymentTransactionStatus.Initiated;
     public decimal Amount { get; set; }
     public Guid CurrencyId { get; set; }
