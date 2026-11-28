@@ -14,7 +14,6 @@ public class TbPurchaseConfirmationItem : SharedKernelBaseTable
     public string? VariantSnapshot { get; set; }
     public int QuantityPurchased { get; set; }
     public decimal UnitPriceSnapshot { get; set; }
-    public string CurrencyCode { get; set; } = null!;
 
     public TbPurchaseConfirmation? PurchaseConfirmation { get; set; }
     public TbReservationItem? ReservationItem { get; set; }
