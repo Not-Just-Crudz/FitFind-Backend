@@ -9,7 +9,7 @@ public class TbAdTargeting : SharedKernelBaseTable
     public int? RadiusKm { get; set; }
     public int? MinAge { get; set; }
     public int? MaxAge { get; set; }
-    public string? InterestTags { get; set; }
 
     public TbAdCampaign? Campaign { get; set; }
+    public ICollection<TbAdTargetingTag> Tags { get; set; } = new List<TbAdTargetingTag>();
 }
