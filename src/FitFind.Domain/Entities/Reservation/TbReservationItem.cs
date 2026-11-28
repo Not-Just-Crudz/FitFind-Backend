@@ -11,7 +11,6 @@ public class TbReservationItem : SharedKernelBaseTable
     public string? SKUSnapshot { get; set; }
     public decimal Quantity { get; set; }
     public decimal UnitPriceSnapshot { get; set; }
-    public string CurrencyCode { get; set; } = null!;
 
     public TbReservation? Reservation { get; set; }
     public TbProductVariant? ProductVariant { get; set; }
