@@ -1,5 +1,6 @@
 using FitFind.Domain.Entities.Ads;
 using FitFind.Domain.Entities.Billing;
+using FitFind.Domain.Entities.Billing.Refund;
 using FitFind.Domain.Entities.Core;
 using FitFind.Domain.Entities.Core.Product;
 using FitFind.Domain.Entities.Delivery;
@@ -102,6 +103,8 @@ public static class SchemaResolver
         { nameof(TbBusinessSubscription),    Billing },
         { nameof(TbPaymentTransaction),      Billing },
         { nameof(TbPaymentAllocation),       Billing },
+        { nameof(TbRefund),                  Billing },
+        { nameof(TbRefundItem),              Billing },
 
         // Platform
         { nameof(TbNotification),            Platform },
