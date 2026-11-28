@@ -1,8 +1,9 @@
 using FitFind.Domain.Enums;
 using FitFind.Domain.Entities.Merchant;
 using FitFind.Domain.Entities.Delivery;
+using FitFind.Domain.Entities.Reservation;
 
-namespace FitFind.Domain.Entities.Reservation;
+namespace FitFind.Domain.Entities.Purchase;
 
 public class TbPurchaseConfirmation : SharedKernelBaseTable
 {
