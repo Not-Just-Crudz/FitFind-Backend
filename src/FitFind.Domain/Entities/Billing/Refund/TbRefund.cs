@@ -1,7 +1,7 @@
 using FitFind.Domain.Entities.Core;
 using FitFind.Domain.Enums;
 
-namespace FitFind.Domain.Entities.Billing;
+namespace FitFind.Domain.Entities.Billing.Refund;
 
 public class TbRefund : SharedKernelBaseTable
 {

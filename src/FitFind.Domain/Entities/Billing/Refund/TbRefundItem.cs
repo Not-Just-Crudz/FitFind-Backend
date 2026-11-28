@@ -1,4 +1,4 @@
-namespace FitFind.Domain.Entities.Billing;
+namespace FitFind.Domain.Entities.Billing.Refund;
 
 public class TbRefundItem : SharedKernelBaseTable
 {
