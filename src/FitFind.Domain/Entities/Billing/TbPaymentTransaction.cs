@@ -1,0 +1,19 @@
+using FitFind.Domain.Enums;
+using FitFind.Domain.Entities.Merchant;
+
+namespace FitFind.Domain.Entities.Billing;
+
+public class TbPaymentTransaction : SharedKernelBaseTable
+{
+    public Guid? PayerUserId { get; set; }
+    public Guid? BusinessId { get; set; }
+    public string PaymentType { get; set; } = null!;
+    public PaymentTransactionStatus Status { get; set; } = PaymentTransactionStatus.Initiated;
+    public decimal Amount { get; set; }
+    public string CurrencyCode { get; set; } = null!;
+    public string? ProviderName { get; set; }
+    public string? ProviderReference { get; set; }
+    public string? FailureReason { get; set; }
+    public DateTime? CompletedAtUtc { get; set; }
+    public TbBusiness? Business { get; set; }
+}
