@@ -1,4 +1,5 @@
 using FitFind.Domain.Enums;
+using FitFind.Domain.Entities.Core;
 using FitFind.Domain.Entities.Merchant;
 using FitFind.Domain.Entities.Billing;
 
@@ -12,7 +13,7 @@ public class TbReservation : SharedKernelBaseTable
 
     public ReservationStatus Status { get; set; } = ReservationStatus.Pending;
     public decimal ReservationFeeAmount { get; set; }
-    public string CurrencyCode { get; set; } = null!;
+    public Guid CurrencyId { get; set; }
     public string? CustomerNote { get; set; }
     public string? MerchantNote { get; set; }
     public DateTime RequestedAtUtc { get; set; }
@@ -22,4 +23,5 @@ public class TbReservation : SharedKernelBaseTable
 
     public TbPaymentTransaction PaymentTransaction { get; set; } = new TbPaymentTransaction();
     public TbBranch? Branch { get; set; }
+    public TbCurrency Currency { get; set; }
 }
