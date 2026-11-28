@@ -1,4 +1,4 @@
-﻿using FitFind.Domain.Entities.Auth;
+using FitFind.Domain.Entities.Auth;
 using LockIn.Infra.Context;
 using Microsoft.AspNetCore.Identity;
 using Microsoft.EntityFrameworkCore;
@@ -28,32 +28,25 @@ public partial class FitFindDbContext : SharedKernelDbContext<TbUser, TbRole>
         #region Identity Tables Schema
 
         builder.Entity<TbUser>()
-            .ToTable("Users",
-            SchemaResolver.Identity);
+            .ToTable("Users", SchemaResolver.Identity);
 
         builder.Entity<TbRole>()
-            .ToTable("Roles",
-            SchemaResolver.Identity);
+            .ToTable("Roles", SchemaResolver.Identity);
 
         builder.Entity<IdentityUserRole<Guid>>()
-            .ToTable("UserRoles",
-            SchemaResolver.Identity);
+            .ToTable("UserRoles", SchemaResolver.Identity);
 
         builder.Entity<IdentityUserClaim<Guid>>()
-            .ToTable("UserClaims",
-            SchemaResolver.Identity);
+            .ToTable("UserClaims", SchemaResolver.Identity);
 
         builder.Entity<IdentityUserLogin<Guid>>()
-            .ToTable("UserLogins",
-            SchemaResolver.Identity);
+            .ToTable("UserLogins", SchemaResolver.Identity);
 
         builder.Entity<IdentityUserToken<Guid>>()
-            .ToTable("UserTokens",
-            SchemaResolver.Identity);
+            .ToTable("UserTokens", SchemaResolver.Identity);
 
         builder.Entity<IdentityRoleClaim<Guid>>()
-            .ToTable("RoleClaims",
-            SchemaResolver.Identity);
+            .ToTable("RoleClaims", SchemaResolver.Identity);
 
         builder.Entity<IdentityPasskeyData>(b =>
         {
@@ -65,7 +58,8 @@ public partial class FitFindDbContext : SharedKernelDbContext<TbUser, TbRole>
 
         foreach (IMutableEntityType entityType in builder.Model.GetEntityTypes())
         {
-            if (typeof(SharedKernelBaseTable).IsAssignableFrom(entityType.ClrType))
+            if (typeof(SharedKernelBaseTable).IsAssignableFrom(entityType.ClrType)
+                && entityType.GetTableName() is null)
             {
                 EntityTypeBuilder? entity = builder.Entity(entityType.ClrType);
 
