@@ -14,4 +14,7 @@ public class TbBusinessSubscription : SharedKernelBaseTable
 
     public TbBusiness? Business { get; set; }
     public TbSubscriptionPlan? Plan { get; set; }
+
+    public Guid PaymentTransactionId { get; set; }
+    public TbPaymentTransaction PaymentTransaction { get; set; } = new TbPaymentTransaction();
 }

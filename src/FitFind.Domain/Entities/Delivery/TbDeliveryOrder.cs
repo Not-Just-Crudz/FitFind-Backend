@@ -1,5 +1,6 @@
-using FitFind.Domain.Enums;
+using FitFind.Domain.Entities.Billing;
 using FitFind.Domain.Entities.Merchant;
+using FitFind.Domain.Enums;
 
 namespace FitFind.Domain.Entities.Delivery;
 
@@ -13,6 +14,12 @@ public class TbDeliveryOrder : SharedKernelBaseTable
     public string? CustomerNote { get; set; }
     public string? MerchantNote { get; set; }
     public DateTime SubmittedAtUtc { get; set; }
+
+
+
+
+    public Guid PaymentTransactionId { get; set; }
+    public TbPaymentTransaction PaymentTransaction { get; set; } = new TbPaymentTransaction();
 
     public TbBranch? Branch { get; set; }
 }
