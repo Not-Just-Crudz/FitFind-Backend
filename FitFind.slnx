@@ -1,4 +1,10 @@
 <Solution>
+  <Folder Name="/SharedKernel/">
+    <Project Path="../../SharedKernel/Src/Api/SharedKernel.Api.csproj" />
+    <Project Path="../../SharedKernel/Src/App/SharedKernel.App.csproj" />
+    <Project Path="../../SharedKernel/Src/Domains/SharedKernel.Domains.csproj" />
+    <Project Path="../../SharedKernel/Src/Infra/SharedKernel.Infra.csproj" />
+  </Folder>
   <Folder Name="/src/">
     <Project Path="src/FitFind.Api/FitFind.Api.csproj" />
     <Project Path="src/FitFind.Application/FitFind.Application.csproj" />
@@ -11,4 +17,5 @@
     <Project Path="tests/FitFind.Domain.UnitTests/FitFind.Domain.UnitTests.csproj" Id="6fad7b61-33a7-40c8-8af2-31ae110ea9f9" />
     <Project Path="tests/FitFind.Infrastructure.IntegrationTests/FitFind.Infrastructure.IntegrationTests.csproj" Id="9cfb41db-01f2-435a-a2f0-a3d90fae00d5" />
   </Folder>
+  <Project Path="../../ToolKits/CS_Utils/Src/Utils.csproj" />
 </Solution>
