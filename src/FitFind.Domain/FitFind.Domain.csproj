@@ -6,4 +6,8 @@
     <Nullable>enable</Nullable>
   </PropertyGroup>
 
+  <ItemGroup>
+    <ProjectReference Include="..\..\..\..\SharedKernel\Src\Domains\SharedKernel.Domains.csproj" />
+  </ItemGroup>
+
 </Project>
