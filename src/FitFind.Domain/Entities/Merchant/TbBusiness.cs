@@ -9,4 +9,5 @@ public class TbBusiness : SharedKernelBaseTable
     public string? Description { get; set; }
     public string? LogoUrl { get; set; }
     public BusinessVerificationStatus VerificationStatus { get; set; } = BusinessVerificationStatus.Unverified;
+    public decimal? DeliveryCommissionPercentage { get; set; }
 }
