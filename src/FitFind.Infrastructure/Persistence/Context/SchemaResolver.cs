@@ -1,3 +1,4 @@
+using FitFind.Domain.Entities.Accounting;
 using FitFind.Domain.Entities.Ads;
 using FitFind.Domain.Entities.Billing;
 using FitFind.Domain.Entities.Billing.Refund;
@@ -38,6 +39,7 @@ public static class SchemaResolver
     public const string Purchase = "Purchase";
     public const string Ads = "Ads";
     public const string Support = "Support";
+    public const string Accounting = "Accounting";
 
     #endregion
 
@@ -105,6 +107,12 @@ public static class SchemaResolver
         { nameof(TbPaymentAllocation),       Billing },
         { nameof(TbRefund),                  Billing },
         { nameof(TbRefundItem),              Billing },
+
+        // Accounting
+        { nameof(TbAccount),              Accounting },
+        { nameof(TbJournalEntry),         Accounting },
+        { nameof(TbJournalEntryLine),     Accounting },
+        { nameof(TbFinancialDisbursement),Accounting },
 
         // Platform
         { nameof(TbNotification),            Platform },
