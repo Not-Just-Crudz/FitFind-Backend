@@ -12,6 +12,10 @@ public class TbBranch : SharedKernelBaseTable
     public decimal? Latitude { get; set; }
     public decimal? Longitude { get; set; }
     public string? PhoneNumber { get; set; }
+    public TimeOnly? OpenFrom { get; set; }
+    public TimeOnly? OpenTo { get; set; }
+    public bool IsActive { get; set; } = true;
 
     public TbBusiness? Business { get; set; }
+    public ICollection<TbBranchHoliday> Holidays { get; set; } = new List<TbBranchHoliday>();
 }

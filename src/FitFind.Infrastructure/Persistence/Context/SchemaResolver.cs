@@ -85,6 +85,7 @@ public static class SchemaResolver
         { nameof(TbBusiness),                Merchant },
         { nameof(TbStoreProfile),            Merchant },
         { nameof(TbBranch),                  Merchant },
+        { nameof(TbBranchHoliday),           Merchant },
         { nameof(TbBusinessEmployee),        Merchant },
         { nameof(TbBusinessInvitation),      Merchant },
         { nameof(TbCollection),              Merchant },
