@@ -12,7 +12,7 @@
   - [DG-04 Store Profile shopping path](#dg-04-store-profile-shopping-path)
   - [DG-05 In-store reservation lifecycle](#dg-05-in-store-reservation-lifecycle)
   - [DG-06 Delivery order journey](#dg-06-delivery-order-journey)
-  - [DG-07 Merchant free account and subscription journey](#dg-07-merchant-free-account-and-subscription-journey)
+ - [DG-07 Retailer onboarding and subscription journey](#dg-07-retailer-onboarding-and-subscription-journey)
   - [DG-08 Merchant business and Store Profile setup](#dg-08-merchant-business-and-store-profile-setup)
   - [DG-09 Product creation and publication](#dg-09-product-creation-and-publication)
   - [DG-10 Branch inventory management](#dg-10-branch-inventory-management)
@@ -38,7 +38,7 @@
   - [`WF-CUS-016`  Recover from reservation exceptions](#wf-cus-016-recover-from-reservation-exceptions)
   - [`WF-CUS-017`  Recover from delivery exceptions](#wf-cus-017-recover-from-delivery-exceptions)
 - [5. Merchant workflows](#5-merchant-workflows)
-  - [`WF-MER-001`  Create a free merchant account and begin live use](#wf-mer-001-create-a-free-merchant-account-and-begin-live-use)
+ - [`WF-MER-001` Request a demo and complete retailer onboarding](#wf-mer-001-request-a-demo-and-complete-retailer-onboarding)
   - [`WF-MER-002`  Upgrade and unlock paid capabilities](#wf-mer-002-upgrade-and-unlock-paid-capabilities)
   - [`WF-MER-003`  Set up the business and Store Profile](#wf-mer-003-set-up-the-business-and-store-profile)
   - [`WF-MER-004`  Add and update physical branches](#wf-mer-004-add-and-update-physical-branches)
@@ -309,40 +309,47 @@ flowchart TD
 
 Separates delivery order review from in-store reservation and leaves delivery policy TBD.
 
-### DG-07 Merchant free account and subscription journey
-
+### DG-07 Retailer onboarding and subscription journey
 
 ```mermaid
 flowchart TD
-  n0(["Retailer creates a free merchant account"])
-  n1["Enter live Merchant Workspace and use available free capabilities with real business information"]
-  n0 --> n1
-  n2["Review visible paid capabilities; free/paid split remains TBD"]
-  n1 --> n2
-  n3{"Upgrade now?"}
-  n2 --> n3
-  n3a["Continue using free capabilities"]
-  n3b["Request upgrade and make payment"]
-  n3 -- "A" --> n3a
-  n3 -- "B" --> n3b
-  n3merge(( ))
-  n3a --> n3merge
-  n3b --> n3merge
-  n4{"Payment successful?"}
-  n3merge --> n4
-  n4a["No: remain on current free access"]
-  n4b["Yes: unlock selected paid capabilities"]
-  n4 -- "A" --> n4a
-  n4 -- "B" --> n4b
-  n4merge(( ))
-  n4a --> n4merge
-  n4b --> n4merge
-  n5(["Normal live use continues with current entitlements"])
-  n4merge --> n5
+  n0(["Retailer visits Become a Partner"])
+  n1["Submit demo request"]
+  n2["FitFind reviews request and contacts retailer"]
+  n3["Arrange and conduct demo"]
+  n4{"Interested in joining FitFind?"}
+  n4a["Close request"]
+  n5["Complete partner verification"]
+  n6{"Approved?"}
+  n6a["Reject application or request further information"]
+  n7["Send owner account invitation"]
+  n8["Owner accepts invitation and creates account"]
+  n9["Set up Store Profile, branches, staff, products, and inventory"]
+  n10["Access Merchant Dashboard with free basic capabilities"]
+  n11{"Upgrade to a paid subscription?"}
+  n11a["Continue using free capabilities"]
+  n11b["Select a paid plan and make payment"]
+  n12{"Payment successful?"}
+  n12a["Remain on free access"]
+  n12b["Unlock selected paid capabilities"]
+  n13["Normal use continues with current entitlements"]
+  n14{"Paid subscription expires?"}
+  n15["Paid capabilities are disabled; free basic listing remains"]
+
+  n0 --> n1 --> n2 --> n3 --> n4
+  n4 -->|No| n4a
+  n4 -->|Yes| n5 --> n6
+  n6 -->|No| n6a
+  n6 -->|Yes| n7 --> n8 --> n9 --> n10
+  n10 --> n11
+  n11 -->|No| n11a --> n13
+  n11 -->|Yes| n11b --> n12
+  n12 -->|No| n12a --> n13
+  n12 -->|Yes| n12b --> n13
+  n13 --> n14
+  n14 -->|No| n13
+  n14 -->|Yes| n15 --> n13
 ```
-
-Shows live free access first, optional upgrade, and unlock only after successful payment.
-
 ### DG-08 Merchant business and Store Profile setup
 
 
@@ -1124,7 +1131,7 @@ Customer is informed when a shop cannot fulfill, or a delivery is cancelled, fai
 
 ## 5. Merchant workflows
 
-### `WF-MER-001`  Create a free merchant account and begin live use
+### `WF-MER-001` Request a demo and complete retailer onboarding
 
 Retailer begins with a free live account, using real business information and available free features.
 
@@ -1169,7 +1176,7 @@ Retailer may continue free or choose an upgrade; successful payment unlocks paid
 | Primary Actor | Retailer / owner |
 | Supporting Actors | FitFind; payment service provider TBD |
 | Trigger | Retailer selects an upgrade path. |
-| Preconditions | Live free merchant account exists; plans and prices are TBD. |
+| Preconditions | Retailer has an approved merchant account and access to the free basic capabilities; plans and prices are TBD. |
 | Source | PDF p.7, 2.4-2.6; p.13 free access decisions |
 | Diagram | DG-07 |
 
@@ -1822,7 +1829,7 @@ Actual sandbox testing (Shopify Development Store and Square Sandbox are example
 | `BR-016` — Delivery fee applies only to delivery | Delivery fee is associated with delivery path only; amount/calculation is TBD. |
 | `BR-017` — Fee amounts remain distinct | Product purchase amount, reservation fee and applicable delivery fee are separate amounts. |
 | `BR-018` — Returns and fee refunds are not finalized | Support review is proposed; any full-fee refund may be approved under a future policy. No automatic refund is promised. |
-| `BR-019` — Free live merchant account and paid unlock | Retailer may begin using free live capabilities with real shop information; successful payment unlocks paid capabilities. Feature split/plans/prices TBD. |
+| `BR-019` — Approved retailer onboarding and hybrid access | Retailers must complete FitFind's demo and partner verification process before receiving an owner account invitation. Approved retailers receive free basic marketplace capabilities. Optional paid subscriptions unlock additional features after successful payment. When a subscription expires, paid capabilities are disabled while the free basic listing remains available. Reservation-based commission applies separately to actual purchases attributed to FitFind reservations. |
 | `BR-020` — Roles and operational notifications are unsettled | Staff permissions and notification behavior require decisions before becoming mandatory detailed behavior. |
 | `BR-021` — AI listing assistance source conflict | If adopted, AI-generated product claims require retailer review/approval. A prior direct request removed this feature; the current documentation brief asks to include it. Do not treat as agreed until reconciled. |
 | `BR-022` — No stock transfers | Do not include any branch-to-branch stock movement capability. Branch stock is updated independently. |
