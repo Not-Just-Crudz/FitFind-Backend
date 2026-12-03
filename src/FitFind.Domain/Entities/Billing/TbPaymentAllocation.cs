@@ -11,7 +11,7 @@ public class TbPaymentAllocation : SharedKernelBaseTable
     public Guid? DeliveryOrderId { get; set; }
     public Guid? SubscriptionId { get; set; }
     public decimal AllocatedAmount { get; set; }
-
+    public string QrCode { get; set; } = string.Empty;
     public TbPaymentTransaction? PaymentTransaction { get; set; }
     public TbReservation? Reservation { get; set; }
     public TbDeliveryOrder? DeliveryOrder { get; set; }
