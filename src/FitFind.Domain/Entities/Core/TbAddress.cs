@@ -1,8 +1,6 @@
 using FitFind.Domain.Entities.Merchant;
-using FitFind.Domain.Entities.Core;
 
 namespace FitFind.Domain.Entities.Core;
-
 public class TbAddress : SharedKernelBaseTable
 {
     public string? StreetName { get; set; }
