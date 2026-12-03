@@ -1,4 +1,7 @@
-namespace FitFind.Domain.Entities.Core;
+using FitFind.Domain.Entities.Merchant;
+using FitFind.Domain.Entities.Core;
+
+namespace FitFind.Domain.Entities.Core;
 
 public class TbAddress : SharedKernelBaseTable
 {
@@ -11,4 +14,8 @@ public class TbAddress : SharedKernelBaseTable
     public string? CountryCode { get; set; }
     public decimal? Latitude { get; set; }
     public decimal? Longitude { get; set; }
+
+    #region Relations Props
+    public ICollection<TbBranch> Branches { get; set; } = new List<TbBranch>();
+    #endregion
 }
