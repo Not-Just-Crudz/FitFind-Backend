@@ -21,7 +21,6 @@ public class TbCommissionTransaction : SharedKernelBaseTable
     public decimal Amount { get; set; }
     public decimal CommissionRatePercentage { get; set; }
     public CommissionTransactionStatus Status { get; set; } = CommissionTransactionStatus.Pending;
-    public string? Reference { get; set; }
     public DateTime OccurredAtUtc { get; set; }
     public DateTime? SettledAtUtc { get; set; }
 
