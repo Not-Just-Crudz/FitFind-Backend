@@ -1,13 +1,17 @@
 using FitFind.Domain.Entities.Core;
+using FitFind.Domain.Entities.Delivery;
+using FitFind.Domain.Entities.Identity;
 using FitFind.Domain.Enums;
 
 namespace FitFind.Domain.Entities.Billing.Refund;
 
 public class TbRefund : SharedKernelBaseTable
 {
+    public Guid CustomerId { get; set; }
     public Guid PaymentTransactionId { get; set; }
-    public decimal Amount { get; set; }
     public Guid CurrencyId { get; set; }
+    public Guid? DeliveryReturnId { get; set; }
+    public decimal Amount { get; set; }
 
     public RefundStatus Status { get; set; } = RefundStatus.Pending;
     public PaymentProviderType Provider { get; set; } = PaymentProviderType.Unknown;
@@ -18,8 +22,10 @@ public class TbRefund : SharedKernelBaseTable
     public DateTime RequestedAtUtc { get; set; }
     public DateTime? CompletedAtUtc { get; set; }
 
+    public TbCustomer Customer { get; set; } = null!;
     public TbPaymentTransaction? PaymentTransaction { get; set; }
     public TbCurrency Currency { get; set; } = null!;
+    public TbDeliveryReturn? DeliveryReturn { get; set; }
 
     public ICollection<TbRefundItem> Items { get; set; } = new List<TbRefundItem>();
 }
