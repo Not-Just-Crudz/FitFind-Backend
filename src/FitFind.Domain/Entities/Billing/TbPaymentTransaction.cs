@@ -9,6 +9,7 @@ public class TbPaymentTransaction : SharedKernelBaseTable
     public Guid? PayerUserId { get; set; }
     public Guid? BusinessId { get; set; }
     public string PaymentType { get; set; } = null!;
+    public string PaymentMethod { get; set; } = null!;
     public PaymentDirectionType Direction { get; set; } = PaymentDirectionType.ToSite;
     public PaymentTransactionStatus Status { get; set; } = PaymentTransactionStatus.Initiated;
     public decimal Amount { get; set; }
@@ -16,7 +17,7 @@ public class TbPaymentTransaction : SharedKernelBaseTable
     public PaymentProviderType Provider { get; set; } = PaymentProviderType.Unknown;
     public string? ProviderReference { get; set; }
     public string? FailureReason { get; set; }
-    public DateTime? CompletedAtUtc { get; set; }
+    public DateTime? PaidAtUtc { get; set; }
     public TbBusiness? Business { get; set; }
     public TbCurrency Currency { get; set; } = null!;
 }
