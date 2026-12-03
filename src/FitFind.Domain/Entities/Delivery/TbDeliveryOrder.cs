@@ -7,14 +7,22 @@ namespace FitFind.Domain.Entities.Delivery;
 
 public class TbDeliveryOrder : SharedKernelBaseTable
 {
-    public Guid CustomerUserId { get; set; }
+    public Guid CustomerId { get; set; }
     public Guid? BranchId { get; set; }
+    public Guid? AddressId { get; set; }
     public DeliveryOrderStatus Status { get; set; } = DeliveryOrderStatus.Submitted;
     public decimal DeliveryFeeAmount { get; set; }
+    public decimal SubtotalAmount { get; set; }
+    public decimal TotalAmount { get; set; }
     public Guid CurrencyId { get; set; }
     public string? CustomerNote { get; set; }
     public string? MerchantNote { get; set; }
+    public string RecipientName { get; set; }
+    public string TrackingReference { get; set; }
+    public string DeliveryProvider { get; set; }
     public DateTime SubmittedAtUtc { get; set; }
+    public DateTime EstimatedDeliveredAtUtc { get; set; }
+    public DateTime DeliveredAtUtc { get; set; }
     public Guid PaymentTransactionId { get; set; }
     public TbPaymentTransaction PaymentTransaction { get; set; } = new TbPaymentTransaction();
     public TbBranch? Branch { get; set; }
