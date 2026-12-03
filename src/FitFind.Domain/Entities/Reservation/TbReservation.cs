@@ -17,9 +17,10 @@ public class TbReservation : SharedKernelBaseTable
     public string? CustomerNote { get; set; }
     public string? MerchantNote { get; set; }
     public DateTime RequestedAtUtc { get; set; }
-    public DateTime? DecidedAtUtc { get; set; }
+    public DateTime? DeclinedAtUtc { get; set; }
+    public DateTime? ApprovedAt { get; set; }
     public DateTime? ReadyAtUtc { get; set; }
-    public DateTime? ClosedAtUtc { get; set; }
+    public DateTime? ExpiresAt { get; set; }
 
     public TbPaymentTransaction PaymentTransaction { get; set; } = new TbPaymentTransaction();
     public TbBranch? Branch { get; set; }
