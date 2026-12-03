@@ -16,8 +16,14 @@ public class TbAccount : SharedKernelBaseTable
     public Guid? BusinessId { get; set; }
     public CurrentStateType CurrentState { get; set; }
 
-    public TbBusiness? Business { get; set; }
+    #region Relations Props
+
     public TbAccount? ParentAccount { get; set; }
+    public TbBusiness? Business { get; set; }
+
     public ICollection<TbAccount> ChildAccounts { get; set; } = new List<TbAccount>();
     public ICollection<TbJournalEntryLine> JournalEntryLines { get; set; } = new List<TbJournalEntryLine>();
+
+    #endregion
+
 }
