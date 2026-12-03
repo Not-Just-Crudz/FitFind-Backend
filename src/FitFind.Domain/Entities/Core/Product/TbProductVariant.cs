@@ -7,5 +7,7 @@ public class TbProductVariant : SharedKernelBaseTable
     public string? Size { get; set; }
     public string? Color { get; set; }
 
+    public bool IsActive { get; set; }
+
     public TbProduct? Product { get; set; }
 }
