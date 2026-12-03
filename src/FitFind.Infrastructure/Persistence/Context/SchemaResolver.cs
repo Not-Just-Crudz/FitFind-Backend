@@ -6,6 +6,7 @@ using FitFind.Domain.Entities.Core;
 using FitFind.Domain.Entities.Core.Product;
 using FitFind.Domain.Entities.Delivery;
 using FitFind.Domain.Entities.Engagement;
+using FitFind.Domain.Entities.Inventory;
 using FitFind.Domain.Entities.Merchant;
 using FitFind.Domain.Entities.Notification;
 using FitFind.Domain.Entities.Purchase;
@@ -61,6 +62,9 @@ public static class SchemaResolver
         { nameof(TbProductImage),            Core },
         { nameof(TbProductTag),              Core },
         { nameof(TbProductTagProduct),       Core },
+
+        // Inventory
+        { nameof(TbBranchInventory),         Inventory },
 
         // Ads
         { nameof(TbAdCampaign),              Ads },
