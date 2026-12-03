@@ -88,6 +88,7 @@ public static class SchemaResolver
         { nameof(TbBranchHoliday),           Merchant },
         { nameof(TbBusinessEmployee),        Merchant },
         { nameof(TbBusinessInvitation),      Merchant },
+        { nameof(TbDemoRequest),             Merchant },
         { nameof(TbCollection),              Merchant },
         { nameof(TbCollectionProduct),       Merchant },
         { nameof(TbProductPromotion),        Merchant },
@@ -96,6 +97,9 @@ public static class SchemaResolver
         { nameof(TbProductReview),           Engagement },
         { nameof(TbWishlistItem),            Engagement },
         { nameof(TbShopFollow),              Engagement },
+        { nameof(TbCustomerPreference),      Engagement },
+        { nameof(TbCustomerFavoriteShop),    Engagement },
+        { nameof(TbCustomerFavoriteBrand),   Engagement },
         { nameof(TbProductWatch),            Engagement },
         { nameof(TbRecentlyViewedProduct),   Engagement },
 
