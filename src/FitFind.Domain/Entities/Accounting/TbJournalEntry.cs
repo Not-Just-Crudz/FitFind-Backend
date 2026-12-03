@@ -18,9 +18,15 @@ public class TbJournalEntry : SharedKernelBaseTable
     public JournalEntryStatus Status { get; set; }
     public Guid? ReversedEntryId { get; set; }
 
+    #region Relations Props
+
     public TbPaymentTransaction? Payment { get; set; }
     public TbJournalEntry? ReversedEntry { get; set; }
+
     public ICollection<TbJournalEntry> ReversedByEntries { get; set; } = new List<TbJournalEntry>();
     public ICollection<TbJournalEntryLine> Lines { get; set; } = new List<TbJournalEntryLine>();
     public ICollection<TbFinancialDisbursement> FinancialDisbursements { get; set; } = new List<TbFinancialDisbursement>();
+
+    #endregion
+
 }
