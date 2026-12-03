@@ -12,6 +12,8 @@ public class TbProduct : SharedKernelBaseTable
     public string? GenderAudience { get; set; }
     public ProductStatus ProductStatus { get; set; } = ProductStatus.Draft;
 
+    public bool IsActive { get; set; }
+
     public Guid BusinessId { get; set; }
 
     public TbBusiness Business { get; set; } = new();
