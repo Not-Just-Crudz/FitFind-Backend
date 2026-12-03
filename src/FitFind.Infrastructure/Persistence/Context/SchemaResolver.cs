@@ -114,7 +114,7 @@ public static class SchemaResolver
         { nameof(TbProductWatch),            Engagement },
         { nameof(TbRecentlyViewedProduct),   Engagement },
         { nameof(TbSearchHistory),           Engagement },
-        { nameof(TbCart),                    Engagement },
+        { nameof(TbCartItem),                Engagement },
 
         // Billing
         { nameof(TbSubscriptionPlan),        Billing },
