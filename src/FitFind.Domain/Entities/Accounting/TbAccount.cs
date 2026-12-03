@@ -12,9 +12,10 @@ public class TbAccount : SharedKernelBaseTable
     public string Name { get; set; } = null!;
     public string? Description { get; set; }
     public AccountType AccountType { get; set; }
+    public CurrentStateType CurrentState { get; set; }
+
     public Guid? ParentAccountId { get; set; }
     public Guid? BusinessId { get; set; }
-    public CurrentStateType CurrentState { get; set; }
 
     #region Relations Props
 
