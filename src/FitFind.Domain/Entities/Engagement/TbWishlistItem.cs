@@ -4,8 +4,10 @@ namespace FitFind.Domain.Entities.Engagement;
 
 public class TbWishlistItem : SharedKernelBaseTable
 {
-    public Guid CustomerUserId { get; set; }
+    public Guid CustomerId { get; set; }
     public Guid VariantId { get; set; }
 
+    #region Relations Props
     public TbProductVariant? Variant { get; set; }
+    #endregion
 }

@@ -8,6 +8,8 @@ public class TbSupportCategory : SharedKernelBaseTable
 
     public bool IsActive { get; set; } = true;
 
+    #region Relations Props
     public ICollection<TbSupportTicket> Tickets { get; set; }
         = new List<TbSupportTicket>();
+    #endregion
 }

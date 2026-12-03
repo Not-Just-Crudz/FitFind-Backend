@@ -27,4 +27,7 @@ public class TbDeliveryOrder : SharedKernelBaseTable
     public TbPaymentTransaction PaymentTransaction { get; set; } = new TbPaymentTransaction();
     public TbBranch? Branch { get; set; }
     public TbCurrency Currency { get; set; } = null!;
+    #region Relations Props
+    public ICollection<TbPurchaseConfirmation> PurchaseConfirmations { get; set; } = new List<TbPurchaseConfirmation>();
+    #endregion
 }

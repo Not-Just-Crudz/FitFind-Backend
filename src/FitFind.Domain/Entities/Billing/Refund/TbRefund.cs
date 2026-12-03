@@ -27,5 +27,7 @@ public class TbRefund : SharedKernelBaseTable
     public TbCurrency Currency { get; set; } = null!;
     public TbDeliveryReturn? DeliveryReturn { get; set; }
 
+    #region Relations Props
     public ICollection<TbRefundItem> Items { get; set; } = new List<TbRefundItem>();
+    #endregion
 }

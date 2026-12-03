@@ -11,5 +11,8 @@ public class TbSupportTicketMessage : SharedKernelBaseTable
 
     public string Message { get; set; } = null!;
 
+    #region Relations Props
     public TbSupportTicket? Ticket { get; set; }
+    public ICollection<TbSupportTicketAttachment> Attachments { get; set; } = new List<TbSupportTicketAttachment>();
+    #endregion
 }

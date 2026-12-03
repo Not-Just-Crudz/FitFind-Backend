@@ -20,4 +20,8 @@ public class TbPaymentTransaction : SharedKernelBaseTable
     public DateTime? PaidAtUtc { get; set; }
     public TbBusiness? Business { get; set; }
     public TbCurrency Currency { get; set; } = null!;
+    #region Relations Props
+    public ICollection<TbJournalEntry> Payments { get; set; } = new List<TbJournalEntry>();
+    public ICollection<TbRefund> Refunds { get; set; } = new List<TbRefund>();
+    #endregion
 }

@@ -4,8 +4,10 @@ namespace FitFind.Domain.Entities.Engagement;
 
 public class TbProductWatch : SharedKernelBaseTable
 {
-    public Guid CustomerUserId { get; set; }
+    public Guid CustomerId { get; set; }
     public Guid ProductVariantId { get; set; }
 
+    #region Relations Props
     public TbProductVariant? ProductVariant { get; set; }
+    #endregion
 }

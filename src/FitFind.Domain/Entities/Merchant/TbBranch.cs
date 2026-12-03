@@ -15,4 +15,6 @@ public class TbBranch : SharedKernelBaseTable
     public TbBusiness? Business { get; set; }
     public TbAddress? Address { get; set; }
     public ICollection<TbBranchHoliday> Holidays { get; set; } = new List<TbBranchHoliday>();
+    public ICollection<TbPurchaseConfirmation> PurchaseConfirmations { get; set; } = new List<TbPurchaseConfirmation>();
+    public ICollection<TbBranchInventory> BranchInventories { get; set; } = new List<TbBranchInventory>();
 }

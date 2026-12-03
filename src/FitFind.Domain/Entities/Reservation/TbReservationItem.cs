@@ -12,6 +12,9 @@ public class TbReservationItem : SharedKernelBaseTable
     public decimal Quantity { get; set; }
     public decimal UnitPriceSnapshot { get; set; }
 
+    #region Relations Props
     public TbReservation? Reservation { get; set; }
     public TbProductVariant? ProductVariant { get; set; }
+    public ICollection<TbPurchaseConfirmationItem> PurchaseConfirmationItems { get; set; } = new List<TbPurchaseConfirmationItem>();
+    #endregion
 }

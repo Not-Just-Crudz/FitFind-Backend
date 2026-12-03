@@ -1,4 +1,5 @@
 using FitFind.Domain.Entities.Billing.Refund;
+using FitFind.Domain.Entities.Engagement;
 
 namespace FitFind.Domain.Entities.Identity;
 
@@ -9,5 +10,8 @@ public class TbCustomer : SharedKernelBaseTable
 {
     public Guid UserId { get; set; }
 
+    #region Relations Props
     public ICollection<TbRefund> Refunds { get; set; } = new List<TbRefund>();
+    public ICollection<TbCartItem> CartItems { get; set; } = new List<TbCartItem>();
+    #endregion
 }

@@ -20,4 +20,5 @@ public class TbDemoRequest : SharedKernelBaseTable
     public DemoRequestStatus Status { get; set; } = DemoRequestStatus.Pending;
 
     public TbAddress? Address { get; set; }
+    public ICollection<TbBusiness> Businesses { get; set; } = new List<TbBusiness>();
 }

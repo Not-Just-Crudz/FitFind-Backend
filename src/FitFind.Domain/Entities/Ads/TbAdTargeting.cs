@@ -10,6 +10,8 @@ public class TbAdTargeting : SharedKernelBaseTable
     public int? MinAge { get; set; }
     public int? MaxAge { get; set; }
 
+    #region Relations Props
     public TbAdCampaign? Campaign { get; set; }
     public ICollection<TbAdTargetingTag> Tags { get; set; } = new List<TbAdTargetingTag>();
+    #endregion
 }

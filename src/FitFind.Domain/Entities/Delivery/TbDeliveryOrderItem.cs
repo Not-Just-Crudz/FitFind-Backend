@@ -13,4 +13,7 @@ public class TbDeliveryOrderItem : SharedKernelBaseTable
     public decimal UnitPriceSnapshot { get; set; }
     public TbDeliveryOrder? DeliveryOrder { get; set; }
     public TbProductVariant? ProductVariant { get; set; }
+    #region Relations Props
+    public ICollection<TbPurchaseConfirmationItem> PurchaseConfirmationItems { get; set; } = new List<TbPurchaseConfirmationItem>();
+    #endregion
 }

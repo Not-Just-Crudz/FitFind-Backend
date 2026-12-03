@@ -5,7 +5,7 @@ namespace FitFind.Domain.Entities.Support;
 
 public class TbSupportTicket : SharedKernelBaseTable
 {
-    public Guid CustomerUserId { get; set; }
+    public Guid CustomerId { get; set; }
     public Guid? BusinessId { get; set; }
 
     public Guid CategoryId { get; set; }
@@ -26,5 +26,9 @@ public class TbSupportTicket : SharedKernelBaseTable
     public TbSupportCategory? Category { get; set; }
     public TbBusiness? Business { get; set; }
 
+    #region Relations Props
     public ICollection<TbSupportTicketMessage> Messages { get; set; } = new List<TbSupportTicketMessage>();
+    public ICollection<TbSupportTicketAssignment> Assignments { get; set; } = new List<TbSupportTicketAssignment>();
+    public ICollection<TbSupportTicketStatusHistory> StatusHistory { get; set; } = new List<TbSupportTicketStatusHistory>();
+    #endregion
 }

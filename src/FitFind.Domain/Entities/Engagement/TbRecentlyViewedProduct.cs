@@ -4,9 +4,11 @@ namespace FitFind.Domain.Entities.Engagement;
 
 public class TbRecentlyViewedProduct : SharedKernelBaseTable
 {
-    public Guid CustomerUserId { get; set; }
+    public Guid CustomerId { get; set; }
     public Guid ProductId { get; set; }
     public DateTime ViewedAt { get; set; }
 
+    #region Relations Props
     public TbProduct? Product { get; set; }
+    #endregion
 }

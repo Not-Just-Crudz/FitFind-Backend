@@ -1,4 +1,5 @@
 using FitFind.Domain.Entities.Merchant;
+using FitFind.Domain.Entities.Engagement;
 using FitFind.Domain.Enums;
 
 namespace FitFind.Domain.Entities.Core.Product;
@@ -18,5 +19,11 @@ public class TbProduct : SharedKernelBaseTable
 
     public TbBusiness Business { get; set; } = new();
     public TbCategory? Category { get; set; }
+    #region Relations Props
     public ICollection<TbProductTagProduct> ProductTags { get; set; } = new List<TbProductTagProduct>();
+    public ICollection<TbProductVariant> Variants { get; set; } = new List<TbProductVariant>();
+    public ICollection<TbProductImage> Images { get; set; } = new List<TbProductImage>();
+    public ICollection<TbProductReview> ProductReviews { get; set; } = new List<TbProductReview>();
+    public ICollection<TbRecentlyViewedProduct> RecentlyViewedProducts { get; set; } = new List<TbRecentlyViewedProduct>();
+    #endregion
 }

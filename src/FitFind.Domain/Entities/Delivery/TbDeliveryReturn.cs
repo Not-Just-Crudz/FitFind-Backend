@@ -6,7 +6,7 @@ namespace FitFind.Domain.Entities.Delivery;
 public class TbDeliveryReturn : SharedKernelBaseTable
 {
     public Guid DeliveryOrderId { get; set; }
-    public Guid CustomerUserId { get; set; }
+    public Guid CustomerId { get; set; }
     public Guid? BranchId { get; set; }
     public DeliveryReturnStatus Status { get; set; } = DeliveryReturnStatus.Requested;
     public string Reason { get; set; } = null!;
@@ -16,7 +16,10 @@ public class TbDeliveryReturn : SharedKernelBaseTable
     public DateTime? ReviewedAtUtc { get; set; }
     public DateTime? CompletedAtUtc { get; set; }
 
+    #region Relations Props
     public TbDeliveryOrder? DeliveryOrder { get; set; }
     public TbBranch? Branch { get; set; }
     public ICollection<TbDeliveryReturnItem> Items { get; set; } = new List<TbDeliveryReturnItem>();
+    public ICollection<TbRefund> Refunds { get; set; } = new List<TbRefund>();
+    #endregion
 }

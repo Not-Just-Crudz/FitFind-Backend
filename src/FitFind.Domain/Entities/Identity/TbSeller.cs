@@ -9,6 +9,8 @@ public class TbSeller : SharedKernelBaseTable
 {
     public Guid UserId { get; set; }
 
+    #region Relations Props
     public ICollection<TbCommissionTransaction> CommissionTransactions { get; set; }
         = new List<TbCommissionTransaction>();
+    #endregion
 }

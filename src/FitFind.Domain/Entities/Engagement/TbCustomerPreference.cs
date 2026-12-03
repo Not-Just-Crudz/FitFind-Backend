@@ -4,7 +4,7 @@ namespace FitFind.Domain.Entities.Engagement;
 
 public class TbCustomerPreference : SharedKernelBaseTable
 {
-    public Guid CustomerUserId { get; set; }
+    public Guid CustomerId { get; set; }
 
     public CustomerAudienceType? Audience { get; set; }
     public string? PreferredStyle { get; set; }

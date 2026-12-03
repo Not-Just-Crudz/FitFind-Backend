@@ -20,4 +20,14 @@ public class TbBusiness : SharedKernelBaseTable
 
     public BusinessVerificationStatus VerificationStatus { get; set; } = BusinessVerificationStatus.Unverified;
     public decimal? DeliveryCommissionPercentage { get; set; }
+
+    #region Relations Props
+    public ICollection<TbProduct> Products { get; set; } = new List<TbProduct>();
+    public ICollection<TbAccount> Accounts { get; set; } = new List<TbAccount>();
+    public ICollection<TbCustomerFavoriteShop> CustomerFavoriteShops { get; set; } = new List<TbCustomerFavoriteShop>();
+    public ICollection<TbShopFollow> ShopFollows { get; set; } = new List<TbShopFollow>();
+    public ICollection<TbSupportTicket> SupportTickets { get; set; } = new List<TbSupportTicket>();
+    public ICollection<TbInventoryIntegration> InventoryIntegrations { get; set; } = new List<TbInventoryIntegration>();
+    public ICollection<TbBranch> Branches { get; set; } = new List<TbBranch>();
+    #endregion
 }

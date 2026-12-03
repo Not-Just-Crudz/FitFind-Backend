@@ -7,7 +7,7 @@ namespace FitFind.Domain.Entities.Purchase;
 
 public class TbPurchaseConfirmation : SharedKernelBaseTable
 {
-    public Guid CustomerUserId { get; set; }
+    public Guid CustomerId { get; set; }
     public Guid BranchId { get; set; }
     public Guid? ReservationId { get; set; }
     public Guid? DeliveryOrderId { get; set; }
@@ -18,4 +18,5 @@ public class TbPurchaseConfirmation : SharedKernelBaseTable
     public TbBranch Branch { get; set; } = new TbBranch();
     public TbReservation? Reservation { get; set; }
     public TbDeliveryOrder? DeliveryOrder { get; set; }
+    public ICollection<TbPurchaseConfirmationItem> PurchaseConfirmationItems { get; set; } = new List<TbPurchaseConfirmationItem>();
 }

@@ -29,7 +29,9 @@ public class TbAdCampaign : SharedKernelBaseTable
     public TbPaymentTransaction? PaymentTransaction { get; set; }
     public TbPlanFeature? PlanFeature { get; set; }
 
+    #region Relations Props
     public ICollection<TbAdCreative> Creatives { get; set; } = new List<TbAdCreative>();
     public ICollection<TbAdTargeting> Targetings { get; set; } = new List<TbAdTargeting>();
     public ICollection<TbAdMetric> Metrics { get; set; } = new List<TbAdMetric>();
+    #endregion
 }

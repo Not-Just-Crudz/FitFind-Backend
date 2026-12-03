@@ -8,5 +8,7 @@ public class TbCartItem : SharedKernelBaseTable
     public Guid ProductVariantId { get; set; }
     public int Quantity { get; set; }
 
+    #region Relations Props
     public TbCustomer Customer { get; set; } = null!;
+    #endregion
 }

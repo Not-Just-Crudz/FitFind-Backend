@@ -14,6 +14,8 @@ public class TbSubscriptionPlan : SharedKernelBaseTable
     public int BillingPeriodValue { get; set; }
     public BillingPeriodUnitType BillingPeriodUnit { get; set; }
 
+    #region Relations Props
     public ICollection<TbPlanFeature> PlanFeatures { get; set; } = new List<TbPlanFeature>();
     public TbCurrency Currency { get; set; } = null!;
+    #endregion
 }
