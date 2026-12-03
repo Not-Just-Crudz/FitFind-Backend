@@ -15,6 +15,8 @@ public class TbBusiness : SharedKernelBaseTable
     public string? FacebookUrl { get; set; }
     public string? InstagramUrl { get; set; }
     public string? TwitterUrl { get; set; }
+    public Guid DemoReqId { get; set; }
+    public TbDemoRequest DemoReq { get; set; }
 
     public BusinessVerificationStatus VerificationStatus { get; set; } = BusinessVerificationStatus.Unverified;
     public decimal? DeliveryCommissionPercentage { get; set; }
