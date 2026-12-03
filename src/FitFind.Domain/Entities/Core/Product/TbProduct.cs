@@ -1,3 +1,4 @@
+using FitFind.Domain.Entities.Merchant;
 using FitFind.Domain.Enums;
 
 namespace FitFind.Domain.Entities.Core.Product;
@@ -11,6 +12,9 @@ public class TbProduct : SharedKernelBaseTable
     public string? GenderAudience { get; set; }
     public ProductStatus ProductStatus { get; set; } = ProductStatus.Draft;
 
+    public Guid BusinessId { get; set; }
+
+    public TbBusiness Business { get; set; } = new();
     public TbCategory? Category { get; set; }
     public ICollection<TbProductTagProduct> ProductTags { get; set; } = new List<TbProductTagProduct>();
 }
