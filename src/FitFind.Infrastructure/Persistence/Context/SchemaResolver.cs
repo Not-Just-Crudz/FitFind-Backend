@@ -6,6 +6,7 @@ using FitFind.Domain.Entities.Core;
 using FitFind.Domain.Entities.Core.Product;
 using FitFind.Domain.Entities.Delivery;
 using FitFind.Domain.Entities.Engagement;
+using FitFind.Domain.Entities.Identity;
 using FitFind.Domain.Entities.Inventory;
 using FitFind.Domain.Entities.Merchant;
 using FitFind.Domain.Entities.Notification;
@@ -51,6 +52,8 @@ public static class SchemaResolver
         { nameof(TbRole),                    Identity },
         { nameof(TbRefreshToken),            Identity },
         { nameof(TbUserSession),             Identity },
+        { nameof(TbCustomer),                Identity },
+        { nameof(TbSeller),                  Identity },
         { nameof(TbAuditLog),                Audit },
 
         // Core
@@ -65,6 +68,7 @@ public static class SchemaResolver
 
         // Inventory
         { nameof(TbBranchInventory),         Inventory },
+        { nameof(TbInventoryIntegration),    Inventory },
 
         // Ads
         { nameof(TbAdCampaign),              Ads },
@@ -76,6 +80,8 @@ public static class SchemaResolver
         // Delivery
         { nameof(TbDeliveryOrder),           Delivery },
         { nameof(TbDeliveryOrderItem),       Delivery },
+        { nameof(TbDeliveryReturn),          Delivery },
+        { nameof(TbDeliveryReturnItem),      Delivery },
 
         // Reservation
         { nameof(TbReservation),             Reservation },
@@ -107,6 +113,8 @@ public static class SchemaResolver
         { nameof(TbCustomerFavoriteBrand),   Engagement },
         { nameof(TbProductWatch),            Engagement },
         { nameof(TbRecentlyViewedProduct),   Engagement },
+        { nameof(TbSearchHistory),           Engagement },
+        { nameof(TbCart),                    Engagement },
 
         // Billing
         { nameof(TbSubscriptionPlan),        Billing },
@@ -124,6 +132,7 @@ public static class SchemaResolver
         { nameof(TbJournalEntry),         Accounting },
         { nameof(TbJournalEntryLine),     Accounting },
         { nameof(TbFinancialDisbursement),Accounting },
+        { nameof(TbCommissionTransaction), Accounting },
 
         // Platform
         { nameof(TbNotification),            Platform },
