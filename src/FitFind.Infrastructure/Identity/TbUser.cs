@@ -19,4 +19,5 @@ public class TbUser : SharedKernelAppUser
 
     public ICollection<TbNotification> Notifications { get; set; } = new List<TbNotification>();
     public ICollection<TbNotificationPreference> NotificationPreferences { get; set; } = new List<TbNotificationPreference>();
+
 }
