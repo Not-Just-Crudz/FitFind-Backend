@@ -13,7 +13,7 @@ public class TbSupportTicketStatusHistory : SharedKernelBaseTable
     public SupportTicketStatus? OldStatus { get; set; }
     public SupportTicketStatus NewStatus { get; set; }
 
-    public Guid? ChangedByUserId { get; set; }
+    public Guid? ChangedBySupportAgentId { get; set; }
     public string? Note { get; set; }
 
     public DateTime ChangedAtUtc { get; set; }

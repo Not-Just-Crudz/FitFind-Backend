@@ -1,3 +1,4 @@
+using FitFind.Domain.Entities.Identity;
 using FitFind.Domain.Entities.Merchant;
 
 namespace FitFind.Domain.Entities.Engagement;
@@ -12,5 +13,7 @@ public class TbCustomerFavoriteShop : SharedKernelBaseTable
 
     #region Relations Props
     public TbBusiness? Business { get; set; }
+    public TbCustomer Customer { get; set; }
+
     #endregion
 }

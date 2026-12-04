@@ -1,6 +1,4 @@
-using FitFind.Domain.Entities.Engagement;
 using FitFind.Domain.Entities.Notification;
-using FitFind.Domain.Entities.Purchase;
 using FitFind.Domain.Entities.Support;
 using SharedKernel.Infra.Identity;
 
@@ -20,4 +18,5 @@ public class TbUser : SharedKernelAppUser
     public ICollection<TbNotification> Notifications { get; set; } = new List<TbNotification>();
     public ICollection<TbNotificationPreference> NotificationPreferences { get; set; } = new List<TbNotificationPreference>();
 
+    public ICollection<TbSupportTicketMessage> SentMessages { get; set; } = new List<TbSupportTicketMessage>();
 }

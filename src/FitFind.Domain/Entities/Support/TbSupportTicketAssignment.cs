@@ -7,8 +7,8 @@
 public class TbSupportTicketAssignment : SharedKernelBaseTable
 {
     public Guid TicketId { get; set; }
-    public Guid AssignedToUserId { get; set; }
-    public Guid AssignedByUserId { get; set; }
+    public Guid AssignedToSupportAgentId { get; set; }
+    public Guid AssignedBySupportAgentId { get; set; }
 
     public DateTime AssignedAtUtc { get; set; }
 

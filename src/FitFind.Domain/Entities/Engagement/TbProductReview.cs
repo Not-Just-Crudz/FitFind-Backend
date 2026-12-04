@@ -1,6 +1,7 @@
-using FitFind.Domain.Enums;
-using FitFind.Domain.Entities.Purchase;
 using FitFind.Domain.Entities.Core.Product;
+using FitFind.Domain.Entities.Identity;
+using FitFind.Domain.Entities.Purchase;
+using FitFind.Domain.Enums;
 
 namespace FitFind.Domain.Entities.Engagement;
 
@@ -19,5 +20,7 @@ public class TbProductReview : SharedKernelBaseTable
     #region Relations Props
     public TbProduct? Product { get; set; }
     public TbPurchaseConfirmationItem? PurchaseConfirmationItem { get; set; }
+    public TbCustomer Customer { get; set; }
+
     #endregion
 }

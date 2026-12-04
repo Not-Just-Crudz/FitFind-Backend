@@ -1,4 +1,5 @@
 using FitFind.Domain.Entities.Core.Product;
+using FitFind.Domain.Entities.Identity;
 
 namespace FitFind.Domain.Entities.Engagement;
 
@@ -12,5 +13,7 @@ public class TbWishlistItem : SharedKernelBaseTable
 
     #region Relations Props
     public TbProductVariant? Variant { get; set; }
+
+    public TbCustomer Customer { get; set; }
     #endregion
 }

@@ -1,3 +1,4 @@
+using FitFind.Domain.Entities.Identity;
 using FitFind.Domain.Enums;
 
 namespace FitFind.Domain.Entities.Engagement;
@@ -8,6 +9,8 @@ namespace FitFind.Domain.Entities.Engagement;
 public class TbCustomerPreference : SharedKernelBaseTable
 {
     public Guid CustomerId { get; set; }
+    public TbCustomer Customer { get; set; }
+
 
     public CustomerAudienceType? Audience { get; set; }
     public string? PreferredStyle { get; set; }

@@ -54,6 +54,7 @@ public static class SchemaResolver
         { nameof(TbUserSession),             Identity },
         { nameof(TbCustomer),                Identity },
         { nameof(TbSeller),                  Identity },
+        { nameof(TbSystemTeam),              Identity },
         { nameof(TbAuditLog),                Audit },
 
         // Core
