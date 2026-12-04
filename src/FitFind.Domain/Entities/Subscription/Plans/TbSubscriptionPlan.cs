@@ -3,6 +3,9 @@ using FitFind.Domain.Entities.Core;
 
 namespace FitFind.Domain.Entities.Subscription.Plans;
 
+/// <summary>
+/// Subscription plan offered to businesses, including price and billing period.
+/// </summary>
 public class TbSubscriptionPlan : SharedKernelBaseTable
 {
     public string Name { get; set; } = null!;

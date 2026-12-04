@@ -2,6 +2,9 @@ using FitFind.Domain.Enums;
 
 namespace FitFind.Domain.Entities.Merchant;
 
+/// <summary>
+/// Invitation for a user to join a business as an employee.
+/// </summary>
 public class TbBusinessInvitation : SharedKernelBaseTable
 {
     public Guid BusinessId { get; set; }

@@ -6,6 +6,9 @@ using FitFind.Domain.Entities.Identity;
 
 namespace FitFind.Domain.Entities.Purchase;
 
+/// <summary>
+/// Confirmation of a completed purchase made at a branch or through a reservation or delivery order.
+/// </summary>
 public class TbPurchaseConfirmation : SharedKernelBaseTable
 {
     public Guid CustomerId { get; set; }

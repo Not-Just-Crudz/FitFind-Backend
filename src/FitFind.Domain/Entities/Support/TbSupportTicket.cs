@@ -3,6 +3,9 @@ using FitFind.Domain.Enums;
 
 namespace FitFind.Domain.Entities.Support;
 
+/// <summary>
+/// Support ticket raised by a customer, optionally against a business, with status and priority.
+/// </summary>
 public class TbSupportTicket : SharedKernelBaseTable
 {
     public Guid CustomerId { get; set; }

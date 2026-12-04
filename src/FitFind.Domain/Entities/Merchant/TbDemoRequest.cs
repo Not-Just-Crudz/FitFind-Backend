@@ -3,6 +3,9 @@ using FitFind.Domain.Enums;
 
 namespace FitFind.Domain.Entities.Merchant;
 
+/// <summary>
+/// Demo request submitted by a prospective merchant.
+/// </summary>
 public class TbDemoRequest : SharedKernelBaseTable
 {
     public string FirstName { get; set; } = null!;

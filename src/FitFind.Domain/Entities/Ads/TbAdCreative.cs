@@ -2,6 +2,9 @@ using FitFind.Domain.Enums;
 
 namespace FitFind.Domain.Entities.Ads;
 
+/// <summary>
+/// Creative asset, such as a headline, image, video, or link, shown for an ad campaign.
+/// </summary>
 public class TbAdCreative : SharedKernelBaseTable
 {
     public Guid CampaignId { get; set; }

@@ -5,6 +5,9 @@ using FitFind.Domain.Enums;
 
 namespace FitFind.Domain.Entities.Billing.Refund;
 
+/// <summary>
+/// Refund requested for a payment transaction, optionally linked to a delivery return.
+/// </summary>
 public class TbRefund : SharedKernelBaseTable
 {
     public Guid CustomerId { get; set; }

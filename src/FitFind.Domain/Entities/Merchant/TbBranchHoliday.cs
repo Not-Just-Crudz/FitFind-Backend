@@ -2,6 +2,9 @@ using FitFind.Domain.Enums;
 
 namespace FitFind.Domain.Entities.Merchant;
 
+/// <summary>
+/// One-time or recurring holiday closure for a branch.
+/// </summary>
 public class TbBranchHoliday : SharedKernelBaseTable
 {
     public Guid BranchId { get; set; }

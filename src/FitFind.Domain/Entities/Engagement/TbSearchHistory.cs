@@ -1,5 +1,8 @@
 namespace FitFind.Domain.Entities.Engagement;
 
+/// <summary>
+/// Search query and filters recorded for a customer.
+/// </summary>
 public class TbSearchHistory : SharedKernelBaseTable
 {
     public Guid? CustomerId { get; set; }

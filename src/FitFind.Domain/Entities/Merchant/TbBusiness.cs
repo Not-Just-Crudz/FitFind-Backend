@@ -2,6 +2,9 @@ using FitFind.Domain.Enums;
 
 namespace FitFind.Domain.Entities.Merchant;
 
+/// <summary>
+/// Merchant business profile and storefront details on the platform.
+/// </summary>
 public class TbBusiness : SharedKernelBaseTable
 {
     public string? LegalName { get; set; }

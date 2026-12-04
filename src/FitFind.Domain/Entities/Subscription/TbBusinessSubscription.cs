@@ -5,6 +5,9 @@ using FitFind.Domain.Entities.Subscription.Plans;
 
 namespace FitFind.Domain.Entities.Subscription;
 
+/// <summary>
+/// Subscription purchased by a business for a subscription plan.
+/// </summary>
 public class TbBusinessSubscription : SharedKernelBaseTable
 {
     public Guid BusinessId { get; set; }

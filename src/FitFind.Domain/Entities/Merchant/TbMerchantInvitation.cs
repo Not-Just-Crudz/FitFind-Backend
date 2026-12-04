@@ -2,6 +2,9 @@ using FitFind.Domain.Enums;
 
 namespace FitFind.Domain.Entities.Merchant;
 
+/// <summary>
+/// Invitation for a prospective merchant to onboard to the platform.
+/// </summary>
 public class TbMerchantInvitation : SharedKernelBaseTable
 {
     public Guid DemoRequestId { get; set; }

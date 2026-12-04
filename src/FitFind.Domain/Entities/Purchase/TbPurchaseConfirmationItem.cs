@@ -5,6 +5,9 @@ using FitFind.Domain.Entities.Reservation;
 
 namespace FitFind.Domain.Entities.Purchase;
 
+/// <summary>
+/// Line item in a purchase confirmation with product and price snapshots captured at purchase time.
+/// </summary>
 public class TbPurchaseConfirmationItem : SharedKernelBaseTable
 {
     public Guid PurchaseConfirmationId { get; set; }

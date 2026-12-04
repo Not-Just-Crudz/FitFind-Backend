@@ -1,5 +1,8 @@
 namespace FitFind.Domain.Entities.Subscription.Plans;
 
+/// <summary>
+/// Predefined value or option for a subscription feature.
+/// </summary>
 public class TbFeatureValue : SharedKernelBaseTable
 {
     public string Name { get; set; } = null!;

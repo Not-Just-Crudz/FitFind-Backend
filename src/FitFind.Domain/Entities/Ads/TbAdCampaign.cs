@@ -6,6 +6,9 @@ using FitFind.Domain.Enums;
 
 namespace FitFind.Domain.Entities.Ads;
 
+/// <summary>
+/// Advertising campaign created by a business, including its budget, schedule, status, and subscription feature usage.
+/// </summary>
 public class TbAdCampaign : SharedKernelBaseTable
 {
     public Guid BusinessId { get; set; }

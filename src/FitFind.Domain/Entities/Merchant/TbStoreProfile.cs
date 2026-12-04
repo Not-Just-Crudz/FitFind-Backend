@@ -1,5 +1,8 @@
 namespace FitFind.Domain.Entities.Merchant;
 
+/// <summary>
+/// Public storefront profile for a business.
+/// </summary>
 public class TbStoreProfile : SharedKernelBaseTable
 {
     public Guid BusinessId { get; set; }

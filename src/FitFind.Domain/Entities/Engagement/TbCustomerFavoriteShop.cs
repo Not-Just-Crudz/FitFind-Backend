@@ -2,6 +2,9 @@ using FitFind.Domain.Entities.Merchant;
 
 namespace FitFind.Domain.Entities.Engagement;
 
+/// <summary>
+/// Shop saved as a favorite by a customer.
+/// </summary>
 public class TbCustomerFavoriteShop : SharedKernelBaseTable
 {
     public Guid CustomerId { get; set; }

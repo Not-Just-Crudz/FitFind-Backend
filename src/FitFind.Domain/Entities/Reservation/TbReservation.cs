@@ -5,6 +5,9 @@ using FitFind.Domain.Entities.Billing;
 
 namespace FitFind.Domain.Entities.Reservation;
 
+/// <summary>
+/// Reservation request for products at a branch, including fee, status, and timing details.
+/// </summary>
 public class TbReservation : SharedKernelBaseTable
 {
     public Guid CustomerId { get; set; }

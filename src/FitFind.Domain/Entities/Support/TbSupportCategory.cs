@@ -1,6 +1,9 @@
 ﻿namespace FitFind.Domain.Entities.Support;
 
 
+/// <summary>
+/// Category used to classify support tickets.
+/// </summary>
 public class TbSupportCategory : SharedKernelBaseTable
 {
     public string Name { get; set; } = null!;

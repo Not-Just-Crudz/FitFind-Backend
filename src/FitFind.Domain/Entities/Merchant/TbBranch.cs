@@ -2,6 +2,9 @@ using FitFind.Domain.Entities.Core;
 
 namespace FitFind.Domain.Entities.Merchant;
 
+/// <summary>
+/// Physical branch or store location belonging to a business.
+/// </summary>
 public class TbBranch : SharedKernelBaseTable
 {
     public Guid BusinessId { get; set; }

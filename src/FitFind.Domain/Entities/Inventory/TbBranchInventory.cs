@@ -4,6 +4,9 @@ using FitFind.Domain.Enums;
 
 namespace FitFind.Domain.Entities.Inventory;
 
+/// <summary>
+/// Stock level and pricing for a product variant at a branch.
+/// </summary>
 public class TbBranchInventory : SharedKernelBaseTable
 {
     public Guid BranchId { get; set; }

@@ -1,5 +1,8 @@
 namespace FitFind.Domain.Entities.Subscription.Plans;
 
+/// <summary>
+/// Association of a feature, its limit, and its value with a subscription plan.
+/// </summary>
 public class TbPlanFeature : SharedKernelBaseTable
 {
     public Guid PlanId { get; set; }

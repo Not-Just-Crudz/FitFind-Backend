@@ -1,5 +1,8 @@
 namespace FitFind.Domain.Entities.Delivery;
 
+/// <summary>
+/// Line item being returned as part of a delivery return.
+/// </summary>
 public class TbDeliveryReturnItem : SharedKernelBaseTable
 {
     public Guid DeliveryReturnId { get; set; }

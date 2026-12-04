@@ -2,6 +2,9 @@ using FitFind.Domain.Enums;
 
 namespace FitFind.Domain.Entities.Notification;
 
+/// <summary>
+/// Delivery attempt of a notification over a specific channel.
+/// </summary>
 public class TbNotificationDelivery : SharedKernelBaseTable
 {
     public Guid NotificationId { get; set; }

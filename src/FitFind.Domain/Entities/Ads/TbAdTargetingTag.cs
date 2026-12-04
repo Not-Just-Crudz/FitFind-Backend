@@ -2,6 +2,9 @@ using FitFind.Domain.Entities.Core.Product;
 
 namespace FitFind.Domain.Entities.Ads;
 
+/// <summary>
+/// Links an ad targeting rule to a product tag used for interest-based targeting.
+/// </summary>
 public class TbAdTargetingTag : SharedKernelBaseTable
 {
     public Guid AdTargetingId { get; set; }

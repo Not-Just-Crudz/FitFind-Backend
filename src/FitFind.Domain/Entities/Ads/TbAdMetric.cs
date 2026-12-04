@@ -2,6 +2,9 @@ using FitFind.Domain.Entities.Core;
 
 namespace FitFind.Domain.Entities.Ads;
 
+/// <summary>
+/// Daily performance metrics recorded for an ad campaign, such as impressions, clicks, conversions, and spend.
+/// </summary>
 public class TbAdMetric : SharedKernelBaseTable
 {
     public Guid CampaignId { get; set; }

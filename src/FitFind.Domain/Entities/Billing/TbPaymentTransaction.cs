@@ -4,6 +4,9 @@ using FitFind.Domain.Entities.Merchant;
 
 namespace FitFind.Domain.Entities.Billing;
 
+/// <summary>
+/// Payment made to or from the platform, including provider details, status, amount, and direction.
+/// </summary>
 public class TbPaymentTransaction : SharedKernelBaseTable
 {
     public Guid? PayerUserId { get; set; }

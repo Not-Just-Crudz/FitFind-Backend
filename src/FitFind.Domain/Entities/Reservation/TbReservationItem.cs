@@ -2,6 +2,9 @@ using FitFind.Domain.Entities.Core.Product;
 
 namespace FitFind.Domain.Entities.Reservation;
 
+/// <summary>
+/// Line item in a reservation with product and price snapshots captured at reservation time.
+/// </summary>
 public class TbReservationItem : SharedKernelBaseTable
 {
     public Guid ReservationId { get; set; }

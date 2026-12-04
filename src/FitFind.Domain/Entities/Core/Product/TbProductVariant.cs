@@ -4,6 +4,9 @@ using FitFind.Domain.Entities.Core.Product;
 
 namespace FitFind.Domain.Entities.Core.Product;
 
+/// <summary>
+/// Purchasable variant of a product, such as a specific size and color combination.
+/// </summary>
 public class TbProductVariant : SharedKernelBaseTable
 {
     public Guid ProductId { get; set; }

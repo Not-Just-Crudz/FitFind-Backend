@@ -4,6 +4,9 @@ using FitFind.Domain.Entities.Subscription;
 
 namespace FitFind.Domain.Entities.Billing;
 
+/// <summary>
+/// Allocates a payment transaction across the reservation, delivery order, or subscription it pays for.
+/// </summary>
 public class TbPaymentAllocation : SharedKernelBaseTable
 {
     public Guid PaymentTransactionId { get; set; }

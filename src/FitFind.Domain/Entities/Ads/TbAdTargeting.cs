@@ -1,5 +1,8 @@
 namespace FitFind.Domain.Entities.Ads;
 
+/// <summary>
+/// Geographic and demographic targeting rules for an ad campaign.
+/// </summary>
 public class TbAdTargeting : SharedKernelBaseTable
 {
     public Guid CampaignId { get; set; }

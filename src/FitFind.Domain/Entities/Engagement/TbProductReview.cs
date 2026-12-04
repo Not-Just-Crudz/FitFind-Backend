@@ -4,6 +4,9 @@ using FitFind.Domain.Entities.Core.Product;
 
 namespace FitFind.Domain.Entities.Engagement;
 
+/// <summary>
+/// Customer review and rating for a purchased product.
+/// </summary>
 public class TbProductReview : SharedKernelBaseTable
 {
     public Guid CustomerId { get; set; }

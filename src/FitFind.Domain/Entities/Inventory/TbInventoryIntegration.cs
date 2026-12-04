@@ -1,5 +1,8 @@
 namespace FitFind.Domain.Entities.Inventory;
 
+/// <summary>
+/// Inventory synchronization integration configured by a business.
+/// </summary>
 public class TbInventoryIntegration : SharedKernelBaseTable
 {
     public Guid BusinessId { get; set; }

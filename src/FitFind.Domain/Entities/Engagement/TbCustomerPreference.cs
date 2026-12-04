@@ -2,6 +2,9 @@ using FitFind.Domain.Enums;
 
 namespace FitFind.Domain.Entities.Engagement;
 
+/// <summary>
+/// Shopping preferences for a customer, such as audience, style, color, and budget.
+/// </summary>
 public class TbCustomerPreference : SharedKernelBaseTable
 {
     public Guid CustomerId { get; set; }

@@ -2,6 +2,9 @@
 
 namespace FitFind.Domain.Entities.Core.Product;
 
+/// <summary>
+/// Promotion applied to a product, such as a discount or buy-one-get-one offer.
+/// </summary>
 public class TbProductPromotion : SharedKernelBaseTable
 {
     public Guid ProductId { get; set; }

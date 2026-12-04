@@ -2,6 +2,9 @@ using FitFind.Domain.Entities.Core.Product;
 
 namespace FitFind.Domain.Entities.Merchant;
 
+/// <summary>
+/// Join entity linking a product to a collection.
+/// </summary>
 public class TbCollectionProduct : SharedKernelBaseTable
 {
     public Guid CollectionId { get; set; }

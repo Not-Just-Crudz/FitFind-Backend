@@ -4,6 +4,9 @@ using FitFind.Domain.Enums;
 
 namespace FitFind.Domain.Entities.Core.Product;
 
+/// <summary>
+/// Product listed by a business, including catalog details, status, and variants.
+/// </summary>
 public class TbProduct : SharedKernelBaseTable
 {
     public Guid? CategoryId { get; set; }

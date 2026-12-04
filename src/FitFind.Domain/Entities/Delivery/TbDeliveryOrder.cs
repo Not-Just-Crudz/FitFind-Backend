@@ -5,6 +5,9 @@ using FitFind.Domain.Enums;
 
 namespace FitFind.Domain.Entities.Delivery;
 
+/// <summary>
+/// Delivery order placed by a customer, including delivery details, totals, and status.
+/// </summary>
 public class TbDeliveryOrder : SharedKernelBaseTable
 {
     public Guid CustomerId { get; set; }

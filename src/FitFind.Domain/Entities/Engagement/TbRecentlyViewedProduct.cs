@@ -2,6 +2,9 @@ using FitFind.Domain.Entities.Core.Product;
 
 namespace FitFind.Domain.Entities.Engagement;
 
+/// <summary>
+/// Product recently viewed by a customer.
+/// </summary>
 public class TbRecentlyViewedProduct : SharedKernelBaseTable
 {
     public Guid CustomerId { get; set; }

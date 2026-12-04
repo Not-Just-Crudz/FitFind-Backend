@@ -1,5 +1,8 @@
 namespace FitFind.Domain.Entities.Merchant;
 
+/// <summary>
+/// Curated collection of products created by a business.
+/// </summary>
 public class TbCollection : SharedKernelBaseTable
 {
     public Guid BusinessId { get; set; }

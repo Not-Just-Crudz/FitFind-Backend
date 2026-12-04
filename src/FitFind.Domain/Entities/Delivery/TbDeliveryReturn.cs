@@ -3,6 +3,9 @@ using FitFind.Domain.Enums;
 
 namespace FitFind.Domain.Entities.Delivery;
 
+/// <summary>
+/// Return request for a delivery order, including status and review details.
+/// </summary>
 public class TbDeliveryReturn : SharedKernelBaseTable
 {
     public Guid DeliveryOrderId { get; set; }

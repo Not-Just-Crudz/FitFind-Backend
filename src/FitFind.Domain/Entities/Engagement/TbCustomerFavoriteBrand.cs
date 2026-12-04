@@ -1,5 +1,8 @@
 namespace FitFind.Domain.Entities.Engagement;
 
+/// <summary>
+/// Brand saved as a favorite by a customer.
+/// </summary>
 public class TbCustomerFavoriteBrand : SharedKernelBaseTable
 {
     public Guid CustomerId { get; set; }

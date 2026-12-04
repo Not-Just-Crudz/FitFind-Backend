@@ -2,6 +2,9 @@ using FitFind.Domain.Enums;
 
 namespace FitFind.Domain.Entities.Notification;
 
+/// <summary>
+/// Notification sent to a user.
+/// </summary>
 public class TbNotification : SharedKernelBaseTable
 {
     public Guid UserId { get; set; }

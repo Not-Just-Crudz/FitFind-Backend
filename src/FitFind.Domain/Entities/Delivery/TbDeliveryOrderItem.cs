@@ -2,6 +2,9 @@ using FitFind.Domain.Entities.Core.Product;
 
 namespace FitFind.Domain.Entities.Delivery;
 
+/// <summary>
+/// Line item in a delivery order with product and price snapshots captured at order time.
+/// </summary>
 public class TbDeliveryOrderItem : SharedKernelBaseTable
 {
     public Guid DeliveryOrderId { get; set; }

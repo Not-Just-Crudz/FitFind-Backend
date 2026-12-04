@@ -1,5 +1,8 @@
 namespace FitFind.Domain.Entities.Core.Product;
 
+/// <summary>
+/// Hierarchical product category used to organize the catalog.
+/// </summary>
 public class TbCategory : SharedKernelBaseTable
 {
     public Guid? ParentCategoryId { get; set; }

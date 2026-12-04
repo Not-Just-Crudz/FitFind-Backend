@@ -2,6 +2,9 @@ using FitFind.Domain.Entities.Identity;
 
 namespace FitFind.Domain.Entities.Engagement;
 
+/// <summary>
+/// Product variant currently in a customer's shopping cart.
+/// </summary>
 public class TbCartItem : SharedKernelBaseTable
 {
     public Guid CustomerId { get; set; }
