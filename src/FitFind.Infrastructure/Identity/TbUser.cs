@@ -17,5 +17,4 @@ public class TbUser : SharedKernelAppUser
 
     public string? ProfileImageUrl { get; set; }
 
-    public ICollection<TbAddress> Addresses { get; set; } = new List<TbAddress>();
 }
