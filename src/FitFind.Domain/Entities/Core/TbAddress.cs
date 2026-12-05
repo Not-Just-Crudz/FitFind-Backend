@@ -1,8 +1,8 @@
 using FitFind.Domain.Entities.Merchant;
 
 namespace FitFind.Domain.Entities.Core;
-/// <summary>
-/// Postal address used by branches and business demo requests.
+/// <summary>
+/// Postal address used by branches and business demo requests.
 /// </summary>
 public class TbAddress : SharedKernelBaseTable
 {

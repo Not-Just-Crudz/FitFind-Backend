@@ -19,7 +19,7 @@ public class TbProductReview : SharedKernelBaseTable
 
     #region Relations Props
     public TbProduct? Product { get; set; }
-    public TbPurchaseConfirmationItem? PurchaseConfirmationItem { get; set; }
+    public TbSaleConfirmationItem? PurchaseConfirmationItem { get; set; }
     public TbCustomer Customer { get; set; }
 
     #endregion

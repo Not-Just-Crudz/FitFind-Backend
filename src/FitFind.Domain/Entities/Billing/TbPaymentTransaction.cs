@@ -1,6 +1,8 @@
-using FitFind.Domain.Enums;
+using FitFind.Domain.Entities.Accounting;
+using FitFind.Domain.Entities.Billing.Refund;
 using FitFind.Domain.Entities.Core;
 using FitFind.Domain.Entities.Merchant;
+using FitFind.Domain.Enums;
 
 namespace FitFind.Domain.Entities.Billing;
 

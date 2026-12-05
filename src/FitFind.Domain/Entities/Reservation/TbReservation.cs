@@ -1,7 +1,8 @@
-using FitFind.Domain.Enums;
+using FitFind.Domain.Entities.Billing;
 using FitFind.Domain.Entities.Core;
 using FitFind.Domain.Entities.Merchant;
-using FitFind.Domain.Entities.Billing;
+using FitFind.Domain.Entities.Purchase;
+using FitFind.Domain.Enums;
 
 namespace FitFind.Domain.Entities.Reservation;
 
@@ -29,6 +30,6 @@ public class TbReservation : SharedKernelBaseTable
     public TbPaymentTransaction PaymentTransaction { get; set; } = new TbPaymentTransaction();
     public TbBranch? Branch { get; set; }
     public TbCurrency Currency { get; set; } = null!;
-    public ICollection<TbPurchaseConfirmation> PurchaseConfirmations { get; set; } = new List<TbPurchaseConfirmation>();
+    public ICollection<TbSaleConfirmation> PurchaseConfirmations { get; set; } = new List<TbSaleConfirmation>();
     #endregion
 }

@@ -89,18 +89,16 @@ public static class SchemaResolver
         { nameof(TbReservationItem),         Reservation },
 
         // Purchase
-        { nameof(TbPurchaseConfirmation),    Purchase },
-        { nameof(TbPurchaseConfirmationItem),Purchase },
+        { nameof(TbSaleConfirmation),    Purchase },
+        { nameof(TbSaleConfirmationItem),Purchase },
 
         // Merchant
         { nameof(TbBusiness),                Merchant },
-        { nameof(TbStoreProfile),            Merchant },
         { nameof(TbBranch),                  Merchant },
         { nameof(TbBranchHoliday),           Merchant },
-        { nameof(TbBusinessEmployee),        Merchant },
+        { nameof(TbBusinessMembership),        Merchant },
         { nameof(TbBusinessInvitation),      Merchant },
         { nameof(TbDemoRequest),             Merchant },
-        { nameof(TbMerchantInvitation),      Merchant },
         { nameof(TbCollection),              Merchant },
         { nameof(TbCollectionProduct),       Merchant },
         { nameof(TbProductPromotion),        Merchant },
@@ -110,9 +108,8 @@ public static class SchemaResolver
         { nameof(TbWishlistItem),            Engagement },
         { nameof(TbShopFollow),              Engagement },
         { nameof(TbCustomerPreference),      Engagement },
-        { nameof(TbCustomerFavoriteShop),    Engagement },
-        { nameof(TbCustomerFavoriteBrand),   Engagement },
-        { nameof(TbProductWatch),            Engagement },
+        { nameof(TbCustomerFavoriteBusiness),    Engagement },
+        { nameof(TbProductView),            Engagement },
         { nameof(TbRecentlyViewedProduct),   Engagement },
         { nameof(TbSearchHistory),           Engagement },
         { nameof(TbCartItem),                Engagement },

@@ -8,7 +8,7 @@ namespace FitFind.Domain.Entities.Purchase;
 /// <summary>
 /// Line item in a purchase confirmation with product and price snapshots captured at purchase time.
 /// </summary>
-public class TbPurchaseConfirmationItem : SharedKernelBaseTable
+public class TbSaleConfirmationItem : SharedKernelBaseTable
 {
     public Guid PurchaseConfirmationId { get; set; }
     public Guid? ReservationItemId { get; set; }
@@ -19,7 +19,7 @@ public class TbPurchaseConfirmationItem : SharedKernelBaseTable
     public int QuantityPurchased { get; set; }
     public decimal UnitPriceSnapshot { get; set; }
 
-    public TbPurchaseConfirmation? PurchaseConfirmation { get; set; }
+    public TbSaleConfirmation? PurchaseConfirmation { get; set; }
     public TbReservationItem? ReservationItem { get; set; }
     public TbDeliveryOrderItem? DeliveryOrderItem { get; set; }
     public TbProductVariant? ProductVariant { get; set; }

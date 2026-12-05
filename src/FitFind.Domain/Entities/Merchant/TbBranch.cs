@@ -1,4 +1,6 @@
 using FitFind.Domain.Entities.Core;
+using FitFind.Domain.Entities.Inventory;
+using FitFind.Domain.Entities.Purchase;
 
 namespace FitFind.Domain.Entities.Merchant;
 
@@ -18,6 +20,6 @@ public class TbBranch : SharedKernelBaseTable
     public TbBusiness? Business { get; set; }
     public TbAddress? Address { get; set; }
     public ICollection<TbBranchHoliday> Holidays { get; set; } = new List<TbBranchHoliday>();
-    public ICollection<TbPurchaseConfirmation> PurchaseConfirmations { get; set; } = new List<TbPurchaseConfirmation>();
+    public ICollection<TbSaleConfirmation> PurchaseConfirmations { get; set; } = new List<TbSaleConfirmation>();
     public ICollection<TbBranchInventory> BranchInventories { get; set; } = new List<TbBranchInventory>();
 }

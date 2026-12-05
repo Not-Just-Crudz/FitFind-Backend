@@ -1,4 +1,5 @@
 using FitFind.Domain.Entities.Core.Product;
+using FitFind.Domain.Entities.Purchase;
 
 namespace FitFind.Domain.Entities.Reservation;
 
@@ -18,6 +19,6 @@ public class TbReservationItem : SharedKernelBaseTable
     #region Relations Props
     public TbReservation? Reservation { get; set; }
     public TbProductVariant? ProductVariant { get; set; }
-    public ICollection<TbPurchaseConfirmationItem> PurchaseConfirmationItems { get; set; } = new List<TbPurchaseConfirmationItem>();
+    public ICollection<TbSaleConfirmationItem> PurchaseConfirmationItems { get; set; } = new List<TbSaleConfirmationItem>();
     #endregion
 }

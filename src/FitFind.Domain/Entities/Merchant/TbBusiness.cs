@@ -1,3 +1,8 @@
+using FitFind.Domain.Entities.Accounting;
+using FitFind.Domain.Entities.Core.Product;
+using FitFind.Domain.Entities.Engagement;
+using FitFind.Domain.Entities.Inventory;
+using FitFind.Domain.Entities.Support;
 using FitFind.Domain.Enums;
 
 namespace FitFind.Domain.Entities.Merchant;
@@ -14,6 +19,9 @@ public class TbBusiness : SharedKernelBaseTable
     public string Email { get; set; } = null!;
     public string? PhoneNumber { get; set; } = null!;
 
+    public string Slug { get; set; } = null!;
+    public string? CoverImageUrl { get; set; }
+
     public string? WebsiteUrl { get; set; }
     public string? FacebookUrl { get; set; }
     public string? InstagramUrl { get; set; }
@@ -27,7 +35,7 @@ public class TbBusiness : SharedKernelBaseTable
     #region Relations Props
     public ICollection<TbProduct> Products { get; set; } = new List<TbProduct>();
     public ICollection<TbAccount> Accounts { get; set; } = new List<TbAccount>();
-    public ICollection<TbCustomerFavoriteShop> CustomerFavoriteShops { get; set; } = new List<TbCustomerFavoriteShop>();
+    public ICollection<TbCustomerFavoriteBusiness> CustomerFavoriteShops { get; set; } = new List<TbCustomerFavoriteBusiness>();
     public ICollection<TbShopFollow> ShopFollows { get; set; } = new List<TbShopFollow>();
     public ICollection<TbSupportTicket> SupportTickets { get; set; } = new List<TbSupportTicket>();
     public ICollection<TbInventoryIntegration> InventoryIntegrations { get; set; } = new List<TbInventoryIntegration>();

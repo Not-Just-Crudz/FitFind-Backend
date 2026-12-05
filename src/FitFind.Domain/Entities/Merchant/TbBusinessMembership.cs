@@ -5,7 +5,7 @@ namespace FitFind.Domain.Entities.Merchant;
 /// <summary>
 /// Employee invited to or working for a business, with their permissions.
 /// </summary>
-public class TbBusinessEmployee : SharedKernelBaseTable
+public class TbBusinessMembership : SharedKernelBaseTable
 {
     public Guid BusinessId { get; set; }
     public Guid UserId { get; set; }
