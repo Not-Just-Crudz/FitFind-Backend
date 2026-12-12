@@ -10,7 +10,6 @@ public sealed class JournalEntryConfig : IEntityTypeConfiguration<TbJournalEntry
     {
         builder.Property(e => e.EntryNumber).HasMaxLength(100).IsRequired();
         builder.Property(e => e.Description).HasMaxLength(1000);
-        builder.Property(e => e.Status).HasMaxLength(30);
 
         builder.HasOne(e => e.Payment).
         WithMany(e => e.Payments).
