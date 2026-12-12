@@ -1,5 +1,9 @@
 using FitFind.Domain.Entities.Accounting;
+using FitFind.Domain.Entities.Ads;
 using FitFind.Domain.Entities.Billing.Refund;
+using FitFind.Domain.Entities.Delivery;
+using FitFind.Domain.Entities.Reservation;
+using FitFind.Domain.Entities.Subscription;
 using FitFind.Domain.Entities.Core;
 using FitFind.Domain.Entities.Merchant;
 using FitFind.Domain.Enums;
@@ -28,5 +32,11 @@ public class TbPaymentTransaction : SharedKernelBaseTable
     #region Relations Props
     public ICollection<TbJournalEntry> Payments { get; set; } = new List<TbJournalEntry>();
     public ICollection<TbRefund> Refunds { get; set; } = new List<TbRefund>();
+    public ICollection<TbDeliveryOrder> DeliveryOrders { get; set; } = new List<TbDeliveryOrder>();
+    public ICollection<TbReservation> Reservations { get; set; } = new List<TbReservation>();
+    public ICollection<TbPaymentAllocation> PaymentAllocations { get; set; } = new List<TbPaymentAllocation>();
+    public ICollection<TbBusinessSubscription> BusinessSubscriptions { get; set; } = new List<TbBusinessSubscription>();
+    public ICollection<TbAdCampaign> AdCampaigns { get; set; } = new List<TbAdCampaign>();
+    public ICollection<TbCommissionTransaction> CommissionTransactions { get; set; } = new List<TbCommissionTransaction>();
     #endregion
 }

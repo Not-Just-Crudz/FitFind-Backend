@@ -19,5 +19,6 @@ public class TbDeliveryOrderItem : SharedKernelBaseTable
     public TbProductVariant? ProductVariant { get; set; }
     #region Relations Props
     public ICollection<TbSaleConfirmationItem> PurchaseConfirmationItems { get; set; } = new List<TbSaleConfirmationItem>();
+    public ICollection<TbDeliveryReturnItem> DeliveryReturnItems { get; set; } = new List<TbDeliveryReturnItem>();
     #endregion
 }

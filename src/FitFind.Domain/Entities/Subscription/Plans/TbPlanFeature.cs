@@ -1,3 +1,5 @@
+using FitFind.Domain.Entities.Ads;
+
 namespace FitFind.Domain.Entities.Subscription.Plans;
 
 /// <summary>
@@ -13,4 +15,5 @@ public class TbPlanFeature : SharedKernelBaseTable
     public TbSubscriptionPlan? Plan { get; set; }
     public TbFeature? Feature { get; set; }
     public TbFeatureValue? FeatureValue { get; set; }
+    public ICollection<TbAdCampaign> AdCampaigns { get; set; } = new List<TbAdCampaign>();
 }

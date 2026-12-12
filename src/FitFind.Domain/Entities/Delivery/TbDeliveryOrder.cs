@@ -34,5 +34,9 @@ public class TbDeliveryOrder : SharedKernelBaseTable
     public TbCurrency Currency { get; set; } = null!;
     #region Relations Props
     public ICollection<TbSaleConfirmation> PurchaseConfirmations { get; set; } = new List<TbSaleConfirmation>();
+    public ICollection<TbDeliveryOrderItem> DeliveryOrderItems { get; set; } = new List<TbDeliveryOrderItem>();
+    public ICollection<TbDeliveryReturn> DeliveryReturns { get; set; } = new List<TbDeliveryReturn>();
+    public ICollection<TbPaymentAllocation> PaymentAllocations { get; set; } = new List<TbPaymentAllocation>();
+    public ICollection<TbCommissionTransaction> CommissionTransactions { get; set; } = new List<TbCommissionTransaction>();
     #endregion
 }

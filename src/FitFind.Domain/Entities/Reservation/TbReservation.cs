@@ -31,5 +31,7 @@ public class TbReservation : SharedKernelBaseTable
     public TbBranch? Branch { get; set; }
     public TbCurrency Currency { get; set; } = null!;
     public ICollection<TbSaleConfirmation> PurchaseConfirmations { get; set; } = new List<TbSaleConfirmation>();
+    public ICollection<TbReservationItem> ReservationItems { get; set; } = new List<TbReservationItem>();
+    public ICollection<TbPaymentAllocation> PaymentAllocations { get; set; } = new List<TbPaymentAllocation>();
     #endregion
 }

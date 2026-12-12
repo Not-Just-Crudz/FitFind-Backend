@@ -19,6 +19,7 @@ public class TbSubscriptionPlan : SharedKernelBaseTable
 
     #region Relations Props
     public ICollection<TbPlanFeature> PlanFeatures { get; set; } = new List<TbPlanFeature>();
+    public ICollection<TbBusinessSubscription> BusinessSubscriptions { get; set; } = new List<TbBusinessSubscription>();
     public TbCurrency Currency { get; set; } = null!;
     #endregion
 }

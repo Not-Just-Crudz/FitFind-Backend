@@ -21,4 +21,5 @@ public class TbBusinessSubscription : SharedKernelBaseTable
 
     public Guid PaymentTransactionId { get; set; }
     public TbPaymentTransaction PaymentTransaction { get; set; } = new TbPaymentTransaction();
+    public ICollection<TbPaymentAllocation> PaymentAllocations { get; set; } = new List<TbPaymentAllocation>();
 }
