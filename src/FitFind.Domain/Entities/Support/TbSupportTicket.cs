@@ -32,6 +32,6 @@ public class TbSupportTicket : SharedKernelBaseTable
     #region Relations Props
     public ICollection<TbSupportTicketMessage> Messages { get; set; } = new List<TbSupportTicketMessage>();
     public ICollection<TbSupportTicketAssignment> Assignments { get; set; } = new List<TbSupportTicketAssignment>();
-    public ICollection<TbSupportTicketStatusHistory> StatusHistory { get; set; } = new List<TbSupportTicketStatusHistory>();
+    public ICollection<TbSupportTicketStatusHistory> StatusHistories { get; set; } = new List<TbSupportTicketStatusHistory>();
     #endregion
 }
