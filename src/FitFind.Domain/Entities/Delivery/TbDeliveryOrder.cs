@@ -1,3 +1,4 @@
+using FitFind.Domain.Entities.Accounting;
 using FitFind.Domain.Entities.Billing;
 using FitFind.Domain.Entities.Core;
 using FitFind.Domain.Entities.Merchant;
