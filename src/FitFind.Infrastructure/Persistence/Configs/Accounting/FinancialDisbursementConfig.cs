@@ -14,7 +14,6 @@ public sealed class FinancialDisbursementConfig : IEntityTypeConfiguration<TbFin
          });
 
         builder.Property(e => e.Amount).HasPrecision(18, 2);
-        builder.Property(e => e.DisbursementType).HasMaxLength(40);
         builder.Property(e => e.PaymentReference).HasMaxLength(200);
         builder.Property(e => e.Description).HasMaxLength(1000);
 
