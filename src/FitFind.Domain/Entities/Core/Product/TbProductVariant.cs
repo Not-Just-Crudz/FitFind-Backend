@@ -1,4 +1,6 @@
 using FitFind.Domain.Entities.Core.Product;
+using FitFind.Domain.Entities.Delivery;
+using FitFind.Domain.Entities.Reservation;
 using FitFind.Domain.Entities.Engagement;
 using FitFind.Domain.Entities.Inventory;
 using FitFind.Domain.Entities.Merchant;
