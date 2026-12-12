@@ -27,5 +27,7 @@ public class TbProductVariant : SharedKernelBaseTable
     public ICollection<TbCartItem> CartItems { get; set; } = new List<TbCartItem>();
     public ICollection<TbProductView> ProductWatches { get; set; } = new List<TbProductView>();
     public ICollection<TbBranchInventory> BranchInventories { get; set; } = new List<TbBranchInventory>();
+    public ICollection<TbReservationItem> ReservationItems { get; set; } = new List<TbReservationItem>();
+    public ICollection<TbDeliveryOrderItem> DeliveryOrderItems { get; set; } = new List<TbDeliveryOrderItem>();
     #endregion
 }

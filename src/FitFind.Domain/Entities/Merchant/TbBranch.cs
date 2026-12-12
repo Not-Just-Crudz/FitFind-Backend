@@ -1,4 +1,6 @@
 using FitFind.Domain.Entities.Core;
+using FitFind.Domain.Entities.Delivery;
+using FitFind.Domain.Entities.Reservation;
 using FitFind.Domain.Entities.Inventory;
 using FitFind.Domain.Entities.Purchase;
 
@@ -22,4 +24,7 @@ public class TbBranch : SharedKernelBaseTable
     public ICollection<TbBranchHoliday> Holidays { get; set; } = new List<TbBranchHoliday>();
     public ICollection<TbSaleConfirmation> PurchaseConfirmations { get; set; } = new List<TbSaleConfirmation>();
     public ICollection<TbBranchInventory> BranchInventories { get; set; } = new List<TbBranchInventory>();
+    public ICollection<TbReservation> Reservations { get; set; } = new List<TbReservation>();
+    public ICollection<TbDeliveryReturn> DeliveryReturns { get; set; } = new List<TbDeliveryReturn>();
+    public ICollection<TbDeliveryOrder> DeliveryOrders { get; set; } = new List<TbDeliveryOrder>();
 }

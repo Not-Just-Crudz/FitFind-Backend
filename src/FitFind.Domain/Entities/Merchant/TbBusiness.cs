@@ -1,4 +1,9 @@
 using FitFind.Domain.Entities.Accounting;
+using FitFind.Domain.Entities.Ads;
+using FitFind.Domain.Entities.Billing;
+using FitFind.Domain.Entities.Delivery;
+using FitFind.Domain.Entities.Reservation;
+using FitFind.Domain.Entities.Subscription;
 using FitFind.Domain.Entities.Core.Product;
 using FitFind.Domain.Entities.Engagement;
 using FitFind.Domain.Entities.Inventory;
@@ -40,5 +45,10 @@ public class TbBusiness : SharedKernelBaseTable
     public ICollection<TbSupportTicket> SupportTickets { get; set; } = new List<TbSupportTicket>();
     public ICollection<TbInventoryIntegration> InventoryIntegrations { get; set; } = new List<TbInventoryIntegration>();
     public ICollection<TbBranch> Branches { get; set; } = new List<TbBranch>();
+    public ICollection<TbCommissionTransaction> CommissionTransactions { get; set; } = new List<TbCommissionTransaction>();
+    public ICollection<TbJournalEntryLine> JournalEntryLines { get; set; } = new List<TbJournalEntryLine>();
+    public ICollection<TbPaymentTransaction> PaymentTransactions { get; set; } = new List<TbPaymentTransaction>();
+    public ICollection<TbBusinessSubscription> BusinessSubscriptions { get; set; } = new List<TbBusinessSubscription>();
+    public ICollection<TbAdCampaign> AdCampaigns { get; set; } = new List<TbAdCampaign>();
     #endregion
 }
